@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.30",
+    "version": "0.1.31",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1310,7 +1310,14 @@
     "检查中…": "Checking…",
     "已粘贴": "Pasted",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Click to collapse/expand a group; right-click to rename it; drag a server onto a group name to regroup",
-    "类型：{t}": "Type: {t}"
+    "类型：{t}": "Type: {t}",
+    "已暂存新增": "Staged addition",
+    "已暂存修改": "Staged modification",
+    "已暂存删除": "Staged deletion",
+    "已暂存的重命名": "Staged rename",
+    "未暂存的修改": "Unstaged modification",
+    "未暂存的删除": "Unstaged deletion",
+    "子目录有改动": "Changes in subdirectories"
   },
   "errors": {
     "CANCELLED": "Cancelled",

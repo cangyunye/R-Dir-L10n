@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.25",
+    "version": "0.1.26",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1310,7 +1310,14 @@
     "检查中…": "Wird geprüft…",
     "已粘贴": "Eingefügt",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Klicken zum Ein-/Ausklappen der Gruppe; Rechtsklick zum Umbenennen; Server auf einen Gruppennamen ziehen zum Umsortieren",
-    "类型：{t}": "Typ: {t}"
+    "类型：{t}": "Typ: {t}",
+    "已暂存新增": "Staged: neue Datei",
+    "已暂存修改": "Staged: Änderung",
+    "已暂存删除": "Staged: Löschung",
+    "已暂存的重命名": "Staged: Umbenennung",
+    "未暂存的修改": "Unstaged: Änderung",
+    "未暂存的删除": "Unstaged: Löschung",
+    "子目录有改动": "Änderungen in Unterordnern"
   },
   "errors": {
     "CANCELLED": "Cancelled",

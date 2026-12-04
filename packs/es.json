@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.25",
+    "version": "0.1.26",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1310,7 +1310,14 @@
     "检查中…": "Comprobando…",
     "已粘贴": "Pegado",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Clic para contraer/expandir el grupo; clic derecho para renombrarlo; arrastra un servidor al nombre del grupo para reagrupar",
-    "类型：{t}": "Tipo: {t}"
+    "类型：{t}": "Tipo: {t}",
+    "已暂存新增": "Adición en staging",
+    "已暂存修改": "Modificación en staging",
+    "已暂存删除": "Eliminación en staging",
+    "已暂存的重命名": "Renombrado en staging",
+    "未暂存的修改": "Modificación sin staging",
+    "未暂存的删除": "Eliminación sin staging",
+    "子目录有改动": "Cambios en subcarpetas"
   },
   "errors": {
     "CANCELLED": "Cancelado",
