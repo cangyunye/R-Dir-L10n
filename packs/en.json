@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.31",
+    "version": "0.1.32",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1317,7 +1317,10 @@
     "已暂存的重命名": "Staged rename",
     "未暂存的修改": "Unstaged modification",
     "未暂存的删除": "Unstaged deletion",
-    "子目录有改动": "Changes in subdirectories"
+    "子目录有改动": "Changes in subdirectories",
+    "两个文件相同，无差异": "Files are identical — no differences",
+    "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Binary file — text comparison not supported (diff contains only a Binary-files line)",
+    "Git 状态": "Git status"
   },
   "errors": {
     "CANCELLED": "Cancelled",

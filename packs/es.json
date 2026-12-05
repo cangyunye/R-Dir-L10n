@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.26",
+    "version": "0.1.27",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1317,7 +1317,10 @@
     "已暂存的重命名": "Renombrado en staging",
     "未暂存的修改": "Modificación sin staging",
     "未暂存的删除": "Eliminación sin staging",
-    "子目录有改动": "Cambios en subcarpetas"
+    "子目录有改动": "Cambios en subcarpetas",
+    "两个文件相同，无差异": "Los archivos son idénticos: sin diferencias",
+    "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Archivo binario: la comparación de texto no está disponible (el diff solo contiene una línea de Binary files)",
+    "Git 状态": "Estado de Git"
   },
   "errors": {
     "CANCELLED": "Cancelado",
