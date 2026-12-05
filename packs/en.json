@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.32",
+    "version": "0.1.33",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -216,7 +216,6 @@
     "应用到右侧：此差异块以左侧为准（右侧记为未保存）": "Apply to right: this hunk takes the left side (right marked unsaved)",
     "应用到左侧：此差异块以右侧为准（左侧记为未保存）": "Apply to left: this hunk takes the right side (left marked unsaved)",
     "应用菜单": "App menu",
-    "开启后右侧滑出预览栏（悬浮拉门，不挤压布局；全应用共用，跟随焦点窗格的选中项），点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "When on, a preview panel slides out on the right (floating drawer, no layout squeeze; shared app-wide, follows the focused pane's selection); clicking a file does not preview directly; images/text/PDF/Office are previewable, other types show an info card.",
     "当前占用：{n} 个文件 · 共 {size}": "Currently using: {n} files · {size} total",
     "当前占用：统计中…": "Currently using: computing…",
     "录制": "Record",
@@ -1320,7 +1319,13 @@
     "子目录有改动": "Changes in subdirectories",
     "两个文件相同，无差异": "Files are identical — no differences",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Binary file — text comparison not supported (diff contains only a Binary-files line)",
-    "Git 状态": "Git status"
+    "Git 状态": "Git status",
+    "展示位置": "Display position",
+    "侧边栏": "Side panel",
+    "居中大窗": "Centered window",
+    "切换为侧边展示": "Switch to side panel",
+    "仅侧边栏模式使用宽度设置": "Width applies to side panel mode only",
+    "开启后按「展示位置」呈现：侧边栏 = 右侧滑出悬浮拉门（不挤压布局）；居中大窗 = 内容区中央大窗（A4 竖版比例、不超出上下屏幕，图片按比例自适应宽高）。均全应用共用、跟随焦点窗格的选中项，点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "When enabled, the preview appears according to “Display position”: Side panel = an overlay drawer sliding out on the right (layout untouched); Centered window = a large window in the middle of the content area (A4 portrait ratio, never exceeding the screen height; images adapt their width/height by aspect ratio). Both are app-wide and follow the focused pane’s selection; clicking a file does not preview it directly; images/text/PDF/Office can be previewed, other types show an info card."
   },
   "errors": {
     "CANCELLED": "Cancelled",

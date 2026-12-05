@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.27",
+    "version": "0.1.28",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -216,7 +216,6 @@
     "应用到右侧：此差异块以左侧为准（右侧记为未保存）": "Aplicar à direita: este bloco usa o lado esquerdo (direita marcada como não salva)",
     "应用到左侧：此差异块以右侧为准（左侧记为未保存）": "Aplicar à esquerda: este bloco usa o lado direito (esquerda marcada como não salva)",
     "应用菜单": "Menu do app",
-    "开启后右侧滑出预览栏（悬浮拉门，不挤压布局；全应用共用，跟随焦点窗格的选中项），点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Ao ativar, um painel de pré-visualização desliza à direita (gaveta flutuante, sem espremer o layout; compartilhado no app todo, segue a seleção do painel em foco); clicar num arquivo não pré-visualiza direto; imagens/texto/PDF/Office são pré-visualizáveis, outros tipos mostram um cartão de informações.",
     "当前占用：{n} 个文件 · 共 {size}": "Em uso agora: {n} arquivos · {size} no total",
     "当前占用：统计中…": "Em uso agora: calculando…",
     "录制": "Gravar",
@@ -1320,7 +1319,13 @@
     "子目录有改动": "Mudanças em subpastas",
     "两个文件相同，无差异": "Os arquivos são idênticos — sem diferenças",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Arquivo binário — comparação de texto não suportada (o diff contém apenas uma linha de Binary files)",
-    "Git 状态": "Status do Git"
+    "Git 状态": "Status do Git",
+    "展示位置": "Posição de exibição",
+    "侧边栏": "Painel lateral",
+    "居中大窗": "Janela central",
+    "切换为侧边展示": "Alternar para painel lateral",
+    "仅侧边栏模式使用宽度设置": "A largura aplica-se apenas ao modo de painel lateral",
+    "开启后按「展示位置」呈现：侧边栏 = 右侧滑出悬浮拉门（不挤压布局）；居中大窗 = 内容区中央大窗（A4 竖版比例、不超出上下屏幕，图片按比例自适应宽高）。均全应用共用、跟随焦点窗格的选中项，点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Ao ativar, a pré-visualização aparece conforme a “Posição de exibição”: Painel lateral = gaveta flutuante que desliza à direita (não comprime o layout); Janela central = janela grande no centro da área de conteúdo (proporção retrato A4, nunca ultrapassando a altura da tela; imagens adaptam largura/altura conforme a proporção). Ambas são compartilhadas em todo o aplicativo e seguem a seleção do painel focado; clicar em um arquivo não pré-visualiza diretamente; imagens/texto/PDF/Office podem ser pré-visualizados, outros tipos mostram um cartão de informações."
   },
   "errors": {
     "CANCELLED": "Cancelado",

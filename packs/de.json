@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.27",
+    "version": "0.1.28",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -216,7 +216,6 @@
     "应用到右侧：此差异块以左侧为准（右侧记为未保存）": "Auf rechts anwenden: Dieser Block übernimmt die linke Seite (rechts als ungespeichert markiert)",
     "应用到左侧：此差异块以右侧为准（左侧记为未保存）": "Auf links anwenden: Dieser Block übernimmt die rechte Seite (links als ungespeichert markiert)",
     "应用菜单": "App-Menü",
-    "开启后右侧滑出预览栏（悬浮拉门，不挤压布局；全应用共用，跟随焦点窗格的选中项），点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Wenn aktiv, gleitet rechts eine Vorschauleiste heraus (schwebende Schublade, das Layout wird nicht verdrängt; appweit geteilt, folgt der Auswahl des fokussierten Bereichs). Ein Klick auf eine Datei zeigt nicht direkt eine Vorschau; Bilder/Text/PDF/Office können in der Vorschau angezeigt werden, andere Typen zeigen eine Infokarte.",
     "当前占用：{n} 个文件 · 共 {size}": "Aktuell belegt: {n} Dateien · insgesamt {size}",
     "当前占用：统计中…": "Aktuell belegt: wird berechnet…",
     "录制": "Aufnehmen",
@@ -1320,7 +1319,13 @@
     "子目录有改动": "Änderungen in Unterordnern",
     "两个文件相同，无差异": "Dateien sind identisch — keine Unterschiede",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Binärdatei — Textvergleich nicht unterstützt (Diff enthält nur eine Binary-files-Zeile)",
-    "Git 状态": "Git-Status"
+    "Git 状态": "Git-Status",
+    "展示位置": "Anzeigeposition",
+    "侧边栏": "Seitenleiste",
+    "居中大窗": "Zentriertes Fenster",
+    "切换为侧边展示": "Zur Seitenleiste wechseln",
+    "仅侧边栏模式使用宽度设置": "Breite gilt nur für den Seitenleisten-Modus",
+    "开启后按「展示位置」呈现：侧边栏 = 右侧滑出悬浮拉门（不挤压布局）；居中大窗 = 内容区中央大窗（A4 竖版比例、不超出上下屏幕，图片按比例自适应宽高）。均全应用共用、跟随焦点窗格的选中项，点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Nach dem Aktivieren wird die Vorschau gemäß „Anzeigeposition“ dargestellt: Seitenleiste = eine überlagerte Leiste, die rechts ausgleitet (beeinflusst das Layout nicht); Zentriertes Fenster = ein großes Fenster in der Mitte des Inhaltsbereichs (A4-Hochformat, überschreitet nie die Bildschirmhöhe; Bilder passen Breite/Höhe automatisch an). Beide gelten app-weit und folgen der Auswahl des fokussierten Fensters; ein Klick auf eine Datei zeigt keine direkte Vorschau; Bilder/Text/PDF/Office sind Vorschau-fähig, andere Typen zeigen eine Infokarte."
   },
   "errors": {
     "CANCELLED": "Cancelled",

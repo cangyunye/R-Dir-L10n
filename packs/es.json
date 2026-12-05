@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.27",
+    "version": "0.1.28",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -216,7 +216,6 @@
     "应用到右侧：此差异块以左侧为准（右侧记为未保存）": "Aplicar a la derecha: este bloque toma el lado izquierdo (derecha marcada como sin guardar)",
     "应用到左侧：此差异块以右侧为准（左侧记为未保存）": "Aplicar a la izquierda: este bloque toma el lado derecho (izquierda marcada como sin guardar)",
     "应用菜单": "Menú de la app",
-    "开启后右侧滑出预览栏（悬浮拉门，不挤压布局；全应用共用，跟随焦点窗格的选中项），点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Al activarlo, un panel de vista previa se despliega a la derecha (cajón flotante, sin apretar el diseño; compartido en toda la app, sigue la selección del panel enfocado); pulsar un archivo no previsualiza directamente; imágenes/texto/PDF/Office son previsualizables, otros tipos muestran una tarjeta de información.",
     "当前占用：{n} 个文件 · 共 {size}": "En uso: {n} archivos · {size} en total",
     "当前占用：统计中…": "En uso: calculando…",
     "录制": "Grabar",
@@ -1320,7 +1319,13 @@
     "子目录有改动": "Cambios en subcarpetas",
     "两个文件相同，无差异": "Los archivos son idénticos: sin diferencias",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Archivo binario: la comparación de texto no está disponible (el diff solo contiene una línea de Binary files)",
-    "Git 状态": "Estado de Git"
+    "Git 状态": "Estado de Git",
+    "展示位置": "Posición de visualización",
+    "侧边栏": "Panel lateral",
+    "居中大窗": "Ventana centrada",
+    "切换为侧边展示": "Cambiar a panel lateral",
+    "仅侧边栏模式使用宽度设置": "La anchura se aplica solo al modo de panel lateral",
+    "开启后按「展示位置」呈现：侧边栏 = 右侧滑出悬浮拉门（不挤压布局）；居中大窗 = 内容区中央大窗（A4 竖版比例、不超出上下屏幕，图片按比例自适应宽高）。均全应用共用、跟随焦点窗格的选中项，点文件不会直接预览；图片/文本/PDF/Office 可预览，其余类型显示信息卡。": "Al activar, la vista previa aparece según la “Posición de visualización”: Panel lateral = cajón flotante que se desliza desde la derecha (no comprime el diseño); Ventana centrada = ventana grande en el centro del área de contenido (proporción vertical A4, sin superar la altura de la pantalla; las imágenes adaptan ancho/alto según su proporción). Ambas son compartidas en toda la aplicación y siguen la selección del panel enfocado; hacer clic en un archivo no lo previsualiza directamente; imágenes/texto/PDF/Office se pueden previsualizar, otros tipos muestran una tarjeta de información."
   },
   "errors": {
     "CANCELLED": "Cancelado",
