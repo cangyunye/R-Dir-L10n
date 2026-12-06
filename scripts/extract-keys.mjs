@@ -103,6 +103,7 @@ const LITERAL_PROP_FILES = [
   "src/components/SettingsDialog.tsx",
   "src/components/Sidebar.tsx",
   "src/components/StatusBar.tsx",
+  "src/components/TaskPanel.tsx",
   "src/components/FileList.tsx",
   "src/lib/themeEditor.ts",
   "src/lib/git-status.ts",
