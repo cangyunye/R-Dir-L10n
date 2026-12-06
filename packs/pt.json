@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.29",
+    "version": "0.1.30",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1373,7 +1373,32 @@
     "适配窗口": "Ajustar à janela",
     "选中压缩包内的文本或图片可内嵌预览（≤10MB）": "Selecione texto ou imagem dentro do arquivo para pré-visualização integrada (≤10MB)",
     "选择要添加的文件": "Escolher arquivos para adicionar",
-    "（正在启动 git…）": "(iniciando git…)"
+    "（正在启动 git…）": "(iniciando git…)",
+    "首行作表头": "Primeira linha como cabeçalho",
+    "表格读取失败": "Falha ao ler a planilha",
+    "空工作表": "Planilha vazia",
+    "复制为": "Copiar como",
+    "隐藏工作表": "Planilha oculta",
+    "列数较多，仅展示前 {n} 列": "Muitas colunas — exibindo apenas as primeiras {n}",
+    "表格较大，已载入前 {n} 行，滚动到底部自动续载": "Planilha grande — primeiras {n} linhas carregadas; role até o fim para carregar mais",
+    "文件图标": "Ícones de arquivo",
+    "系统原生": "Nativo do sistema",
+    "系统原生:docx/xlsx 等显示关联应用图标(Word/Excel 等),exe 显示每文件真实图标;无关联的类型回退内置图标": "Nativo do sistema: docx/xlsx etc. mostram o ícone do aplicativo associado (Word/Excel etc.), exe mostra o ícone real de cada arquivo; tipos sem associação voltam aos ícones internos",
+    "搜索表格内容…": "Pesquisar conteúdo da planilha…",
+    "清空搜索": "Limpar pesquisa",
+    "行密度": "Densidade das linhas",
+    "舒适": "Confortável",
+    "紧凑": "Compacta",
+    "只读预览": "Pré-visualização somente leitura",
+    "未选择 · 点击单元格开始": "Sem seleção · clique em uma célula para começar",
+    "{range} · {n} 个单元格": "{range} · {n} células",
+    "没有匹配的行": "Nenhuma linha correspondente",
+    "换个关键词或清空搜索试试": "Tente outra palavra-chave ou limpe a pesquisa",
+    "已复制 {n}×{m} 区域 · {fmt}": "Intervalo {n}×{m} copiado · {fmt}",
+    "复制选区（CSV）": "Copiar seleção (CSV)",
+    "{n} 个工作表": "{n} planilhas",
+    "切换为居中展示": "Mudar para exibição centralizada",
+    "首页缩略图（「外部打开」查看全文）": "Miniatura da primeira página (abra externamente para o texto completo)"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1402,6 +1427,10 @@
     "IN_USE": "Arquivo em uso",
     "REGISTRY_ERR": "Erro do registro de plugins",
     "ARCHIVE_DISABLED": "O visualizador de arquivos está desativado",
-    "ARCHIVE_TAR_READONLY": "Apenas zips suportam excluir/adicionar entradas (a família tar é somente leitura)"
+    "ARCHIVE_TAR_READONLY": "Apenas zips suportam excluir/adicionar entradas (a família tar é somente leitura)",
+    "SHEET_NOT_FOUND": "Planilha não encontrada",
+    "SHEET_OPEN": "Falha ao abrir a planilha",
+    "SHEET_PARSE": "Falha ao analisar a planilha",
+    "SHEET_TOO_LARGE": "Planilha muito grande"
   }
 }

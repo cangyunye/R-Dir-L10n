@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.29",
+    "version": "0.1.30",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1373,7 +1373,32 @@
     "适配窗口": "Ajustar a la ventana",
     "选中压缩包内的文本或图片可内嵌预览（≤10MB）": "Selecciona texto o imagen dentro del archivo para vista previa integrada (≤10 MB)",
     "选择要添加的文件": "Elegir archivos para añadir",
-    "（正在启动 git…）": "(iniciando git…)"
+    "（正在启动 git…）": "(iniciando git…)",
+    "首行作表头": "Primera fila como encabezado",
+    "表格读取失败": "Error al leer la hoja",
+    "空工作表": "Hoja vacía",
+    "复制为": "Copiar como",
+    "隐藏工作表": "Hoja oculta",
+    "列数较多，仅展示前 {n} 列": "Muchas columnas: solo se muestran las primeras {n}",
+    "表格较大，已载入前 {n} 行，滚动到底部自动续载": "Hoja grande: primeras {n} filas cargadas; desplázate al final para cargar más",
+    "文件图标": "Iconos de archivo",
+    "系统原生": "Nativo del sistema",
+    "系统原生:docx/xlsx 等显示关联应用图标(Word/Excel 等),exe 显示每文件真实图标;无关联的类型回退内置图标": "Nativo del sistema: docx/xlsx etc. muestran el icono de la aplicación asociada (Word/Excel, etc.), exe muestra el icono real de cada archivo; los tipos sin asociación vuelven a los iconos integrados",
+    "搜索表格内容…": "Buscar contenido de la hoja…",
+    "清空搜索": "Borrar búsqueda",
+    "行密度": "Densidad de filas",
+    "舒适": "Cómoda",
+    "紧凑": "Compacta",
+    "只读预览": "Vista previa de solo lectura",
+    "未选择 · 点击单元格开始": "Sin selección · haz clic en una celda para empezar",
+    "{range} · {n} 个单元格": "{range} · {n} celdas",
+    "没有匹配的行": "No hay filas coincidentes",
+    "换个关键词或清空搜索试试": "Prueba otra palabra clave o borra la búsqueda",
+    "已复制 {n}×{m} 区域 · {fmt}": "Rango {n}×{m} copiado · {fmt}",
+    "复制选区（CSV）": "Copiar selección (CSV)",
+    "{n} 个工作表": "{n} hojas",
+    "切换为居中展示": "Cambiar a vista centrada",
+    "首页缩略图（「外部打开」查看全文）": "Miniatura de la primera página (abre externamente para ver el texto completo)"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1402,6 +1427,10 @@
     "IN_USE": "Archivo en uso",
     "REGISTRY_ERR": "Error del registro de plugins",
     "ARCHIVE_DISABLED": "El visor de archivos está desactivado",
-    "ARCHIVE_TAR_READONLY": "Solo los zip admiten eliminar/añadir entradas (la familia tar es de solo lectura)"
+    "ARCHIVE_TAR_READONLY": "Solo los zip admiten eliminar/añadir entradas (la familia tar es de solo lectura)",
+    "SHEET_NOT_FOUND": "Hoja no encontrada",
+    "SHEET_OPEN": "Error al abrir la hoja",
+    "SHEET_PARSE": "Error al analizar la hoja",
+    "SHEET_TOO_LARGE": "Hoja demasiado grande"
   }
 }

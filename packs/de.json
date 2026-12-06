@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.29",
+    "version": "0.1.30",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1373,7 +1373,32 @@
     "适配窗口": "An Fenster anpassen",
     "选中压缩包内的文本或图片可内嵌预览（≤10MB）": "Text oder Bild im Archiv auswählen für Inline-Vorschau (≤10 MB)",
     "选择要添加的文件": "Dateien zum Hinzufügen wählen",
-    "（正在启动 git…）": "(git wird gestartet…)"
+    "（正在启动 git…）": "(git wird gestartet…)",
+    "首行作表头": "Erste Zeile als Kopfzeile",
+    "表格读取失败": "Tabellenblatt konnte nicht gelesen werden",
+    "空工作表": "Leeres Blatt",
+    "复制为": "Kopieren als",
+    "隐藏工作表": "Ausgeblendetes Blatt",
+    "列数较多，仅展示前 {n} 列": "Viele Spalten – nur die ersten {n} werden angezeigt",
+    "表格较大，已载入前 {n} 行，滚动到底部自动续载": "Große Tabelle – erste {n} Zeilen geladen; an das Ende scrollen, um weitere zu laden",
+    "文件图标": "Dateisymbole",
+    "系统原生": "Systemeigen",
+    "系统原生:docx/xlsx 等显示关联应用图标(Word/Excel 等),exe 显示每文件真实图标;无关联的类型回退内置图标": "Systemeigen: docx/xlsx usw. zeigen das Symbol der zugeordneten App (Word/Excel usw.), exe das echte Symbol pro Datei; Typen ohne Zuordnung fallen auf eingebaute Symbole zurück",
+    "搜索表格内容…": "Blattinhalt durchsuchen…",
+    "清空搜索": "Suche löschen",
+    "行密度": "Zeilendichte",
+    "舒适": "Komfortabel",
+    "紧凑": "Kompakt",
+    "只读预览": "Schreibgeschützte Vorschau",
+    "未选择 · 点击单元格开始": "Keine Auswahl · Zelle anklicken zum Start",
+    "{range} · {n} 个单元格": "{range} · {n} Zellen",
+    "没有匹配的行": "Keine passenden Zeilen",
+    "换个关键词或清空搜索试试": "Anderes Schlüsselwort versuchen oder Suche löschen",
+    "已复制 {n}×{m} 区域 · {fmt}": "{n}×{m} Bereich kopiert · {fmt}",
+    "复制选区（CSV）": "Auswahl kopieren (CSV)",
+    "{n} 个工作表": "{n} Blätter",
+    "切换为居中展示": "Zur zentrierten Ansicht wechseln",
+    "首页缩略图（「外部打开」查看全文）": "Miniatur der ersten Seite (für den Volltext extern öffnen)"
   },
   "errors": {
     "CANCELLED": "Cancelled",
@@ -1402,6 +1427,10 @@
     "IN_USE": "Datei wird verwendet",
     "REGISTRY_ERR": "Plugin-Registry-Fehler",
     "ARCHIVE_DISABLED": "Archivbetrachter ist deaktiviert",
-    "ARCHIVE_TAR_READONLY": "Nur zip-Archive unterstützen Löschen/Hinzufügen von Einträgen (tar-Familie ist schreibgeschützt)"
+    "ARCHIVE_TAR_READONLY": "Nur zip-Archive unterstützen Löschen/Hinzufügen von Einträgen (tar-Familie ist schreibgeschützt)",
+    "SHEET_NOT_FOUND": "Blatt nicht gefunden",
+    "SHEET_OPEN": "Tabellenblatt konnte nicht geöffnet werden",
+    "SHEET_PARSE": "Tabellenblatt konnte nicht geparst werden",
+    "SHEET_TOO_LARGE": "Tabellenblatt zu groß"
   }
 }
