@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.32",
+    "version": "0.1.33",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1294,6 +1294,9 @@
     "本地 git 仓库：状态栏分支芯片；目录/文件右键 Git 日志、提交、拉取/推送、恢复 HEAD、与任意提交比较、分支切换": "Repositórios git locais: chip de branch na barra de status; clique direito: histórico do Git, commit, pull/push, restaurar para HEAD, comparar com qualquer commit e troca de branch",
     "搜索类型": "Tipo de busca",
     "按类型过滤结果（文件夹 / 文件 / 图片 / 视频 / 程序）": "Filtrar resultados por tipo (pastas / arquivos / imagens / vídeos / programas)",
+    "全部": "Tudo",
+    "视频": "Vídeos",
+    "程序": "Programas",
     "插件已是最新版本": "O plugin está atualizado",
     "检查插件更新失败": "Falha ao verificar atualizações do plugin",
     "检查插件更新失败：{msg}": "Falha ao verificar atualizações do plugin: {msg}",
