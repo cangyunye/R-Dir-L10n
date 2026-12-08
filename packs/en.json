@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.40",
+    "version": "0.1.41",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1518,7 +1518,30 @@
     "按目录分组（同目录结果聚合显示）": "Group by folder (merge results in the same folder)",
     "最近搜索": "Recent searches",
     "清除最近搜索": "Clear recent searches",
-    "关闭预览": "Close preview"
+    "关闭预览": "Close preview",
+    "Win+E 已接管。": "Win+E is now taken over.",
+    "Win+E 已接管；关闭窗口将隐藏到托盘，保证热键始终可用。": "Win+E is taken over; closing the window hides it to the tray so the hotkey keeps working.",
+    "仅 Windows 支持。": "Windows only.",
+    "会关闭所有已打开的资源管理器窗口，确定？": "This closes all open Explorer windows. Continue?",
+    "只写当前用户注册表（HKCU），无需管理员。Win+E 接管默认开启（登录后最小化到托盘），默认文件管理器默认关闭；后者接管的是 ShellExecute 入口（运行框、其他应用、右键打开），资源管理器内部双击导航与任务栏图标仍由 Explorer 处理。便携版移动目录后首次启动会自动修复路径；删除程序前请先关闭这两项。": "Writes only to the current user registry (HKCU); no administrator rights required. Win+E takeover is enabled by default (starts minimized to the tray after sign-in), while the default file manager is off by default. The latter covers only ShellExecute entry points (Run dialog, other apps, context-menu Open); double-click navigation inside Explorer and the taskbar icon are still handled by Explorer. The portable version repairs the registry path on first launch after the folder is moved; turn both options off before deleting the program.",
+    "启用后写登录自启（--background），关闭窗口隐藏到托盘，保证 Win+E 始终可用。": "When enabled, adds a login startup entry (--background); closing the window hides it to the tray so Win+E keeps working.",
+    "已取消 Win+E 接管；重启资源管理器后 Win+E 还给 Explorer。": "Win+E takeover removed; restart Explorer to give Win+E back to Explorer.",
+    "已取消默认文件管理器。": "Default file manager disabled.",
+    "已启用；若热键未生效，请重启资源管理器后重试。": "Enabled. If the hotkey does not work, restart Explorer and try again.",
+    "已接管「运行」框、其他应用等入口的文件夹打开。": "Folder opening from the Run dialog, other apps, and similar entry points is now handled by R-Dir.",
+    "已设为默认文件管理器。": "Set as the default file manager.",
+    "当前 open 动词由其他程序接管，未自动覆盖。": "The open verb is currently handled by another app and was not overwritten.",
+    "接管 Win+E（需常驻托盘）": "Take over Win+E (requires tray residency)",
+    "未启用。启用后从「运行」框、其他应用打开目录会进入 R-Dir。": "Disabled. When enabled, opening a folder from the Run dialog or other apps goes to R-Dir.",
+    "正在读取…": "Loading…",
+    "注册表仍指向旧路径：{path}（重新启用即可修复）": "The registry still points to the old path: {path} (re-enable to repair)",
+    "注册表已写入，但热键尚未注册：请重启资源管理器后重试。": "The registry was updated, but the hotkey is not registered yet: restart Explorer and try again.",
+    "确定重启": "Restart",
+    "设为打开文件夹的默认程序": "Set as the default app for opening folders",
+    "资源管理器已重启。": "Explorer restarted.",
+    "重启资源管理器": "Restart Explorer",
+    "重试注册热键": "Retry hotkey registration",
+    "默认文件管理器": "Default file manager"
   },
   "errors": {
     "CANCELLED": "Cancelled",
@@ -1551,6 +1574,9 @@
     "SHEET_NOT_FOUND": "Sheet not found",
     "SHEET_OPEN": "Failed to open spreadsheet",
     "SHEET_PARSE": "Failed to parse spreadsheet",
-    "SHEET_TOO_LARGE": "Spreadsheet too large"
+    "SHEET_TOO_LARGE": "Spreadsheet too large",
+    "SHELLMODE_FAILED": "System integration failed",
+    "HOTKEY_CONFLICT": "Win+E is unavailable",
+    "EXPLORER_RESTART_FAILED": "Failed to restart Explorer"
   }
 }

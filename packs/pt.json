@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.35",
+    "version": "0.1.36",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1518,7 +1518,30 @@
     "按目录分组（同目录结果聚合显示）": "Agrupar por pasta (agrupar resultados da mesma pasta)",
     "最近搜索": "Pesquisas recentes",
     "清除最近搜索": "Limpar pesquisas recentes",
-    "关闭预览": "Fechar visualização"
+    "关闭预览": "Fechar visualização",
+    "Win+E 已接管。": "Win+E foi assumido.",
+    "Win+E 已接管；关闭窗口将隐藏到托盘，保证热键始终可用。": "Win+E foi assumido; fechar a janela a oculta na bandeja para manter o atalho disponível.",
+    "仅 Windows 支持。": "Somente no Windows.",
+    "会关闭所有已打开的资源管理器窗口，确定？": "Isso fecha todas as janelas do Explorer abertas. Continuar?",
+    "只写当前用户注册表（HKCU），无需管理员。Win+E 接管默认开启（登录后最小化到托盘），默认文件管理器默认关闭；后者接管的是 ShellExecute 入口（运行框、其他应用、右键打开），资源管理器内部双击导航与任务栏图标仍由 Explorer 处理。便携版移动目录后首次启动会自动修复路径；删除程序前请先关闭这两项。": "Grava apenas no registro do usuário atual (HKCU); não requer administrador. A assunção do Win+E vem ativada por padrão (inicia minimizada na bandeja após o login); o gerenciador de arquivos padrão vem desativado por padrão. Este último cobre apenas entradas ShellExecute (caixa Executar, outros aplicativos, Abrir no menu de contexto); a navegação por duplo clique dentro do Explorer e o ícone da barra de tarefas continuam sendo tratados pelo Explorer. A versão portátil corrige o caminho no registro na primeira inicialização após mover a pasta; desative as duas opções antes de excluir o programa.",
+    "启用后写登录自启（--background），关闭窗口隐藏到托盘，保证 Win+E 始终可用。": "Quando ativado, adiciona a inicialização automática (--background); fechar a janela a oculta na bandeja para manter o Win+E disponível.",
+    "已取消 Win+E 接管；重启资源管理器后 Win+E 还给 Explorer。": "A assunção do Win+E foi removida; reinicie o Explorer para devolver o Win+E ao Explorer.",
+    "已取消默认文件管理器。": "Gerenciador de arquivos padrão desativado.",
+    "已启用；若热键未生效，请重启资源管理器后重试。": "Ativado. Se o atalho não funcionar, reinicie o Explorer e tente novamente.",
+    "已接管「运行」框、其他应用等入口的文件夹打开。": "A abertura de pastas pela caixa Executar, outros aplicativos e entradas semelhantes agora é feita pelo R-Dir.",
+    "已设为默认文件管理器。": "Definido como gerenciador de arquivos padrão.",
+    "当前 open 动词由其他程序接管，未自动覆盖。": "O verbo open está sendo usado por outro aplicativo e não foi substituído.",
+    "接管 Win+E（需常驻托盘）": "Assumir Win+E (requer permanência na bandeja)",
+    "未启用。启用后从「运行」框、其他应用打开目录会进入 R-Dir。": "Desativado. Quando ativado, abrir uma pasta pela caixa Executar ou por outros aplicativos abre no R-Dir.",
+    "正在读取…": "Carregando…",
+    "注册表仍指向旧路径：{path}（重新启用即可修复）": "O registro ainda aponta para o caminho antigo: {path} (reative para corrigir)",
+    "注册表已写入，但热键尚未注册：请重启资源管理器后重试。": "O registro foi gravado, mas o atalho ainda não está registrado: reinicie o Explorer e tente novamente.",
+    "确定重启": "Reiniciar",
+    "设为打开文件夹的默认程序": "Definir como aplicativo padrão para abrir pastas",
+    "资源管理器已重启。": "Explorer reiniciado.",
+    "重启资源管理器": "Reiniciar o Explorer",
+    "重试注册热键": "Tentar registrar o atalho novamente",
+    "默认文件管理器": "Gerenciador de arquivos padrão"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1551,6 +1574,9 @@
     "SHEET_NOT_FOUND": "Planilha não encontrada",
     "SHEET_OPEN": "Falha ao abrir a planilha",
     "SHEET_PARSE": "Falha ao analisar a planilha",
-    "SHEET_TOO_LARGE": "Planilha muito grande"
+    "SHEET_TOO_LARGE": "Planilha muito grande",
+    "SHELLMODE_FAILED": "Falha na integração com o sistema",
+    "HOTKEY_CONFLICT": "Win+E indisponível",
+    "EXPLORER_RESTART_FAILED": "Falha ao reiniciar o Explorer"
   }
 }

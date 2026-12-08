@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.35",
+    "version": "0.1.36",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1518,7 +1518,30 @@
     "按目录分组（同目录结果聚合显示）": "Agrupar por carpeta (unir resultados de la misma carpeta)",
     "最近搜索": "Búsquedas recientes",
     "清除最近搜索": "Borrar búsquedas recientes",
-    "关闭预览": "Cerrar vista previa"
+    "关闭预览": "Cerrar vista previa",
+    "Win+E 已接管。": "Win+E está adoptado.",
+    "Win+E 已接管；关闭窗口将隐藏到托盘，保证热键始终可用。": "Win+E está adoptado; al cerrar la ventana se oculta en la bandeja para que la tecla siga disponible.",
+    "仅 Windows 支持。": "Solo disponible en Windows.",
+    "会关闭所有已打开的资源管理器窗口，确定？": "Esto cierra todas las ventanas del Explorador abiertas. ¿Continuar?",
+    "只写当前用户注册表（HKCU），无需管理员。Win+E 接管默认开启（登录后最小化到托盘），默认文件管理器默认关闭；后者接管的是 ShellExecute 入口（运行框、其他应用、右键打开），资源管理器内部双击导航与任务栏图标仍由 Explorer 处理。便携版移动目录后首次启动会自动修复路径；删除程序前请先关闭这两项。": "Solo escribe en el registro del usuario actual (HKCU); no requiere administrador. La adopción de Win+E está activada de forma predeterminada (se inicia minimizada en la bandeja tras iniciar sesión); el administrador de archivos predeterminado está desactivado de forma predeterminada. Este último solo cubre entradas de ShellExecute (cuadro Ejecutar, otras aplicaciones, Abrir en el menú contextual); la navegación con doble clic dentro del Explorador y el icono de la barra de tareas siguen gestionados por el Explorador. La versión portátil repara la ruta del registro en el primer inicio tras mover la carpeta; desactiva ambas opciones antes de eliminar el programa.",
+    "启用后写登录自启（--background），关闭窗口隐藏到托盘，保证 Win+E 始终可用。": "Al activarlo, añade el inicio automático (--background); al cerrar la ventana se oculta en la bandeja para que Win+E siga disponible.",
+    "已取消 Win+E 接管；重启资源管理器后 Win+E 还给 Explorer。": "Se ha quitado la adopción de Win+E; reinicia el Explorador para devolver Win+E al Explorador.",
+    "已取消默认文件管理器。": "Administrador de archivos predeterminado desactivado.",
+    "已启用；若热键未生效，请重启资源管理器后重试。": "Activado. Si la tecla no funciona, reinicia el Explorador y vuelve a intentarlo.",
+    "已接管「运行」框、其他应用等入口的文件夹打开。": "La apertura de carpetas desde el cuadro Ejecutar, otras aplicaciones y entradas similares ahora la gestiona R-Dir.",
+    "已设为默认文件管理器。": "Establecido como administrador de archivos predeterminado.",
+    "当前 open 动词由其他程序接管，未自动覆盖。": "El verbo open lo gestiona otra aplicación y no se sobrescribió.",
+    "接管 Win+E（需常驻托盘）": "Adoptar Win+E (requiere permanecer en la bandeja)",
+    "未启用。启用后从「运行」框、其他应用打开目录会进入 R-Dir。": "Desactivado. Al activarlo, abrir una carpeta desde el cuadro Ejecutar u otras aplicaciones se abre en R-Dir.",
+    "正在读取…": "Cargando…",
+    "注册表仍指向旧路径：{path}（重新启用即可修复）": "El registro aún apunta a la ruta anterior: {path} (vuelve a activarlo para repararlo)",
+    "注册表已写入，但热键尚未注册：请重启资源管理器后重试。": "El registro se escribió, pero la tecla aún no está registrada: reinicia el Explorador y vuelve a intentarlo.",
+    "确定重启": "Reiniciar",
+    "设为打开文件夹的默认程序": "Establecer como aplicación predeterminada para abrir carpetas",
+    "资源管理器已重启。": "Explorador reiniciado.",
+    "重启资源管理器": "Reiniciar el Explorador",
+    "重试注册热键": "Reintentar el registro de la tecla",
+    "默认文件管理器": "Administrador de archivos predeterminado"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1551,6 +1574,9 @@
     "SHEET_NOT_FOUND": "Hoja no encontrada",
     "SHEET_OPEN": "Error al abrir la hoja",
     "SHEET_PARSE": "Error al analizar la hoja",
-    "SHEET_TOO_LARGE": "Hoja demasiado grande"
+    "SHEET_TOO_LARGE": "Hoja demasiado grande",
+    "SHELLMODE_FAILED": "Error de integración con el sistema",
+    "HOTKEY_CONFLICT": "Win+E no está disponible",
+    "EXPLORER_RESTART_FAILED": "No se pudo reiniciar el Explorador"
   }
 }

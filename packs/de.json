@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.35",
+    "version": "0.1.36",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1518,7 +1518,30 @@
     "按目录分组（同目录结果聚合显示）": "Nach Ordner gruppieren (Ergebnisse im selben Ordner zusammenfassen)",
     "最近搜索": "Letzte Suchen",
     "清除最近搜索": "Letzte Suchen löschen",
-    "关闭预览": "Vorschau schließen"
+    "关闭预览": "Vorschau schließen",
+    "Win+E 已接管。": "Win+E wurde übernommen.",
+    "Win+E 已接管；关闭窗口将隐藏到托盘，保证热键始终可用。": "Win+E ist übernommen; beim Schließen wird das Fenster in den Infobereich ausgeblendet, damit der Hotkey verfügbar bleibt.",
+    "仅 Windows 支持。": "Nur unter Windows verfügbar.",
+    "会关闭所有已打开的资源管理器窗口，确定？": "Dadurch werden alle geöffneten Explorer-Fenster geschlossen. Fortfahren?",
+    "只写当前用户注册表（HKCU），无需管理员。Win+E 接管默认开启（登录后最小化到托盘），默认文件管理器默认关闭；后者接管的是 ShellExecute 入口（运行框、其他应用、右键打开），资源管理器内部双击导航与任务栏图标仍由 Explorer 处理。便携版移动目录后首次启动会自动修复路径；删除程序前请先关闭这两项。": "Schreibt nur in die Registrierung des aktuellen Benutzers (HKCU), keine Administratorrechte nötig. Die Win+E-Übernahme ist standardmäßig aktiviert (startet nach der Anmeldung minimiert im Infobereich), der Standard-Dateimanager ist standardmäßig deaktiviert. Letzterer betrifft nur ShellExecute-Einstiegspunkte (Ausführen-Dialog, andere Apps, Öffnen im Kontextmenü); die Doppelklick-Navigation in Explorer und das Taskleisten-Symbol werden weiterhin von Explorer verarbeitet. Die Portable-Version repariert den Registrierungspfad beim ersten Start nach dem Verschieben des Ordners; deaktivieren Sie beide Optionen, bevor Sie das Programm löschen.",
+    "启用后写登录自启（--background），关闭窗口隐藏到托盘，保证 Win+E 始终可用。": "Wenn aktiviert, wird ein Autostart-Eintrag (--background) angelegt; beim Schließen wird das Fenster in den Infobereich ausgeblendet, damit Win+E verfügbar bleibt.",
+    "已取消 Win+E 接管；重启资源管理器后 Win+E 还给 Explorer。": "Win+E-Übernahme entfernt; nach einem Neustart von Explorer steht Win+E wieder Explorer zur Verfügung.",
+    "已取消默认文件管理器。": "Standard-Dateimanager deaktiviert.",
+    "已启用；若热键未生效，请重启资源管理器后重试。": "Aktiviert. Falls der Hotkey nicht funktioniert, Explorer neu starten und erneut versuchen.",
+    "已接管「运行」框、其他应用等入口的文件夹打开。": "Das Öffnen von Ordnern über den Ausführen-Dialog, andere Apps und ähnliche Einstiegspunkte wird jetzt von R-Dir übernommen.",
+    "已设为默认文件管理器。": "Als Standard-Dateimanager festgelegt.",
+    "当前 open 动词由其他程序接管，未自动覆盖。": "Das open-Verb wird derzeit von einer anderen App übernommen und wurde nicht überschrieben.",
+    "接管 Win+E（需常驻托盘）": "Win+E übernehmen (erfordert Verbleib im Infobereich)",
+    "未启用。启用后从「运行」框、其他应用打开目录会进入 R-Dir。": "Deaktiviert. Wenn aktiviert, werden Ordner aus dem Ausführen-Dialog oder anderen Apps in R-Dir geöffnet.",
+    "正在读取…": "Wird geladen…",
+    "注册表仍指向旧路径：{path}（重新启用即可修复）": "Die Registrierung verweist noch auf den alten Pfad: {path} (erneut aktivieren, um zu reparieren)",
+    "注册表已写入，但热键尚未注册：请重启资源管理器后重试。": "Die Registrierung wurde geschrieben, aber der Hotkey ist noch nicht registriert: Explorer neu starten und erneut versuchen.",
+    "确定重启": "Neu starten",
+    "设为打开文件夹的默认程序": "Als Standard-App zum Öffnen von Ordnern festlegen",
+    "资源管理器已重启。": "Explorer wurde neu gestartet.",
+    "重启资源管理器": "Explorer neu starten",
+    "重试注册热键": "Hotkey-Registrierung wiederholen",
+    "默认文件管理器": "Standard-Dateimanager"
   },
   "errors": {
     "CANCELLED": "Cancelled",
@@ -1551,6 +1574,9 @@
     "SHEET_NOT_FOUND": "Blatt nicht gefunden",
     "SHEET_OPEN": "Tabellenblatt konnte nicht geöffnet werden",
     "SHEET_PARSE": "Tabellenblatt konnte nicht geparst werden",
-    "SHEET_TOO_LARGE": "Tabellenblatt zu groß"
+    "SHEET_TOO_LARGE": "Tabellenblatt zu groß",
+    "SHELLMODE_FAILED": "Systemintegration fehlgeschlagen",
+    "HOTKEY_CONFLICT": "Win+E ist nicht verfügbar",
+    "EXPLORER_RESTART_FAILED": "Explorer konnte nicht neu gestartet werden"
   }
 }
