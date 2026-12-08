@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.38",
+    "version": "0.1.39",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1492,7 +1492,16 @@
     "路径已复制": "Path copied",
     "过滤": "Filter",
     "项": "items",
-    "（第 {line} 行，第 {column} 列）": " (line {line}, column {column})"
+    "（第 {line} 行，第 {column} 列）": " (line {line}, column {column})",
+    "排序": "Sort",
+    "结果排序（目录始终在前）": "Sort results (folders first)",
+    "排序：{k}": "Sort: {k}",
+    "升序": "Ascending",
+    "降序": "Descending",
+    "找到 {n} 条": "{n} results",
+    "找到 {n} 处匹配": "{n} matches",
+    "耗时 {n} ms": "{n} ms",
+    "↑↓ 选择 · Enter 打开 · Alt+Enter 定位": "↑↓ select · Enter open · Alt+Enter reveal"
   },
   "errors": {
     "CANCELLED": "Cancelled",

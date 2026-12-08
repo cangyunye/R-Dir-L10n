@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.33",
+    "version": "0.1.34",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1492,7 +1492,16 @@
     "路径已复制": "Caminho copiado",
     "过滤": "Filtrar",
     "项": "itens",
-    "（第 {line} 行，第 {column} 列）": " (linha {line}, coluna {column})"
+    "（第 {line} 行，第 {column} 列）": " (linha {line}, coluna {column})",
+    "排序": "Ordenação",
+    "结果排序（目录始终在前）": "Ordenar resultados (pastas primeiro)",
+    "排序：{k}": "Ordenação: {k}",
+    "升序": "Crescente",
+    "降序": "Decrescente",
+    "找到 {n} 条": "{n} resultados",
+    "找到 {n} 处匹配": "{n} correspondências",
+    "耗时 {n} ms": "{n} ms",
+    "↑↓ 选择 · Enter 打开 · Alt+Enter 定位": "↑↓ selecionar · Enter abrir · Alt+Enter revelar"
   },
   "errors": {
     "CANCELLED": "Cancelado",

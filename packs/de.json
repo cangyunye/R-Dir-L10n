@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.33",
+    "version": "0.1.34",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1492,7 +1492,16 @@
     "路径已复制": "Pfad kopiert",
     "过滤": "Filtern",
     "项": "Einträge",
-    "（第 {line} 行，第 {column} 列）": " (Zeile {line}, Spalte {column})"
+    "（第 {line} 行，第 {column} 列）": " (Zeile {line}, Spalte {column})",
+    "排序": "Sortierung",
+    "结果排序（目录始终在前）": "Ergebnisse sortieren (Ordner zuerst)",
+    "排序：{k}": "Sortierung: {k}",
+    "升序": "Aufsteigend",
+    "降序": "Absteigend",
+    "找到 {n} 条": "{n} Treffer",
+    "找到 {n} 处匹配": "{n} Übereinstimmungen",
+    "耗时 {n} ms": "{n} ms",
+    "↑↓ 选择 · Enter 打开 · Alt+Enter 定位": "↑↓ auswählen · Enter öffnen · Alt+Enter anzeigen"
   },
   "errors": {
     "CANCELLED": "Cancelled",
