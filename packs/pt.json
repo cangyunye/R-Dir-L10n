@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.36",
+    "version": "0.1.37",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1541,7 +1541,8 @@
     "资源管理器已重启。": "Explorer reiniciado.",
     "重启资源管理器": "Reiniciar o Explorer",
     "重试注册热键": "Tentar registrar o atalho novamente",
-    "默认文件管理器": "Gerenciador de arquivos padrão"
+    "默认文件管理器": "Gerenciador de arquivos padrão",
+    "打开 R-Dir": "Abrir R-Dir"
   },
   "errors": {
     "CANCELLED": "Cancelado",

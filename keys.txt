@@ -775,6 +775,7 @@ zip 压缩包应用内浏览：双击窗口化查看内部文件（zip:// 目录
 打开 Git Diff…
 打开 Git 工具失败：{msg}
 打开 GitHub 仓库
+打开 R-Dir
 打开 URL 失败：{msg}
 打开仓库失败：{msg}
 打开使用指南

@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.36",
+    "version": "0.1.37",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1541,7 +1541,8 @@
     "资源管理器已重启。": "Explorer wurde neu gestartet.",
     "重启资源管理器": "Explorer neu starten",
     "重试注册热键": "Hotkey-Registrierung wiederholen",
-    "默认文件管理器": "Standard-Dateimanager"
+    "默认文件管理器": "Standard-Dateimanager",
+    "打开 R-Dir": "R-Dir öffnen"
   },
   "errors": {
     "CANCELLED": "Cancelled",

@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.36",
+    "version": "0.1.37",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1541,7 +1541,8 @@
     "资源管理器已重启。": "Explorador reiniciado.",
     "重启资源管理器": "Reiniciar el Explorador",
     "重试注册热键": "Reintentar el registro de la tecla",
-    "默认文件管理器": "Administrador de archivos predeterminado"
+    "默认文件管理器": "Administrador de archivos predeterminado",
+    "打开 R-Dir": "Abrir R-Dir"
   },
   "errors": {
     "CANCELLED": "Cancelado",
