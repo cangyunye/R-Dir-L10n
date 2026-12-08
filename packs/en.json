@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1501,7 +1501,24 @@
     "找到 {n} 条": "{n} results",
     "找到 {n} 处匹配": "{n} matches",
     "耗时 {n} ms": "{n} ms",
-    "↑↓ 选择 · Enter 打开 · Alt+Enter 定位": "↑↓ select · Enter open · Alt+Enter reveal"
+    "↑↓ 选择 · Enter 打开 · Alt+Enter 定位": "↑↓ select · Enter open · Alt+Enter reveal",
+    "筛选": "Filter",
+    "按大小 / 修改时间筛选（目录不参与大小筛选）": "Filter by size / modified time (folders are excluded from size filters)",
+    "空文件": "Empty file",
+    "小文件（≤ 1 MB）": "Small (≤ 1 MB)",
+    "中文件（1–100 MB）": "Medium (1–100 MB)",
+    "大文件（> 100 MB）": "Large (> 100 MB)",
+    "今天": "Today",
+    "最近 7 天": "Last 7 days",
+    "最近 30 天": "Last 30 days",
+    "今年": "This year",
+    "更早": "Earlier",
+    "清除筛选": "Clear filters",
+    "筛选：{t}": "Filter: {t}",
+    "按目录分组（同目录结果聚合显示）": "Group by folder (merge results in the same folder)",
+    "最近搜索": "Recent searches",
+    "清除最近搜索": "Clear recent searches",
+    "关闭预览": "Close preview"
   },
   "errors": {
     "CANCELLED": "Cancelled",
