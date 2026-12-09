@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.42",
+    "version": "0.1.43",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1449,12 +1449,7 @@
     "请选择两个不同的文件进行比较": "Select two different files to compare",
     "读取所选文件失败，无法比较": "Failed to read the selected file; cannot compare",
     "读取源码…": "Reading source…",
-    "JSON 结构树": "JSON structure tree",
-    "JSON 解析失败，已切换到原文视图。": "Failed to parse JSON — switched to raw view.",
     "JSON 解析失败，无法格式化": "JSON parsing failed; cannot format",
-    "JSON 解析失败：{message}{location}": "JSON parse failed: {message}{location}",
-    "JSON 读取失败": "Failed to read JSON",
-    "JSON 预览": "JSON preview",
     "key 已复制": "Key copied",
     "上一个命中": "Previous match",
     "上一个命中（Shift + Enter）": "Previous match (Shift + Enter)",
@@ -1542,7 +1537,20 @@
     "重启资源管理器": "Restart Explorer",
     "重试注册热键": "Retry hotkey registration",
     "默认文件管理器": "Default file manager",
-    "打开 R-Dir": "Open R-Dir"
+    "打开 R-Dir": "Open R-Dir",
+    "{format} 结构树": "{format} structure tree",
+    "{format} 预览": "{format} preview",
+    "{format} 读取失败": "Failed to read {format}",
+    "{format} 解析失败：{message}{location}": "Failed to parse {format}: {message}{location}",
+    "{format} 解析失败，已切换到原文视图。": "Failed to parse {format} — switched to raw view.",
+    "{format} 解析失败，无法复制": "Failed to parse {format} — cannot copy",
+    "原文已复制": "Raw content copied",
+    "复制原文": "Copy raw",
+    "复制子树为 JSON": "Copy subtree as JSON",
+    "拖动调整列宽（双击按内容自适应）": "Drag to resize the column (double-click to fit content)",
+    "所选列自适应": "Fit selected columns",
+    "全部列自适应": "Fit all columns",
+    "重置全部列宽": "Reset all column widths"
   },
   "errors": {
     "CANCELLED": "Cancelled",

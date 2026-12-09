@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.37",
+    "version": "0.1.38",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1449,12 +1449,7 @@
     "请选择两个不同的文件进行比较": "Selecciona dos archivos diferentes para comparar",
     "读取所选文件失败，无法比较": "No se pudo leer el archivo seleccionado; no se puede comparar",
     "读取源码…": "Leyendo código fuente…",
-    "JSON 结构树": "Árbol de estructura JSON",
-    "JSON 解析失败，已切换到原文视图。": "No se pudo analizar el JSON; se cambió a la vista sin formato.",
     "JSON 解析失败，无法格式化": "No se pudo analizar el JSON; no se puede formatear",
-    "JSON 解析失败：{message}{location}": "Error al analizar el JSON: {message}{location}",
-    "JSON 读取失败": "No se pudo leer el JSON",
-    "JSON 预览": "Vista previa de JSON",
     "key 已复制": "Clave copiada",
     "上一个命中": "Coincidencia anterior",
     "上一个命中（Shift + Enter）": "Coincidencia anterior (Shift + Enter)",
@@ -1542,7 +1537,20 @@
     "重启资源管理器": "Reiniciar el Explorador",
     "重试注册热键": "Reintentar el registro de la tecla",
     "默认文件管理器": "Administrador de archivos predeterminado",
-    "打开 R-Dir": "Abrir R-Dir"
+    "打开 R-Dir": "Abrir R-Dir",
+    "{format} 结构树": "Árbol de estructura {format}",
+    "{format} 预览": "Vista previa de {format}",
+    "{format} 读取失败": "No se pudo leer {format}",
+    "{format} 解析失败：{message}{location}": "Error al analizar {format}: {message}{location}",
+    "{format} 解析失败，已切换到原文视图。": "No se pudo analizar {format}; se cambió a la vista sin formato.",
+    "{format} 解析失败，无法复制": "No se pudo analizar {format}; no se puede copiar",
+    "原文已复制": "Contenido sin formato copiado",
+    "复制原文": "Copiar sin formato",
+    "复制子树为 JSON": "Copiar subárbol como JSON",
+    "拖动调整列宽（双击按内容自适应）": "Arrastra para redimensionar la columna (doble clic ajusta al contenido)",
+    "所选列自适应": "Ajustar columnas seleccionadas al contenido",
+    "全部列自适应": "Ajustar todas las columnas al contenido",
+    "重置全部列宽": "Restablecer el ancho de todas las columnas"
   },
   "errors": {
     "CANCELLED": "Cancelado",

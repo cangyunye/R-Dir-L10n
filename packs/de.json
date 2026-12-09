@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.37",
+    "version": "0.1.38",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1449,12 +1449,7 @@
     "请选择两个不同的文件进行比较": "Bitte zwei verschiedene Dateien zum Vergleichen auswählen",
     "读取所选文件失败，无法比较": "Die ausgewählte Datei konnte nicht gelesen werden; Vergleich nicht möglich",
     "读取源码…": "Quelltext wird gelesen…",
-    "JSON 结构树": "JSON-Strukturbaum",
-    "JSON 解析失败，已切换到原文视图。": "JSON konnte nicht analysiert werden – zur Rohansicht gewechselt.",
     "JSON 解析失败，无法格式化": "JSON-Analyse fehlgeschlagen; Formatierung nicht möglich",
-    "JSON 解析失败：{message}{location}": "JSON-Analyse fehlgeschlagen: {message}{location}",
-    "JSON 读取失败": "JSON konnte nicht gelesen werden",
-    "JSON 预览": "JSON-Vorschau",
     "key 已复制": "Schlüssel kopiert",
     "上一个命中": "Vorheriger Treffer",
     "上一个命中（Shift + Enter）": "Vorheriger Treffer (Shift + Enter)",
@@ -1542,7 +1537,20 @@
     "重启资源管理器": "Explorer neu starten",
     "重试注册热键": "Hotkey-Registrierung wiederholen",
     "默认文件管理器": "Standard-Dateimanager",
-    "打开 R-Dir": "R-Dir öffnen"
+    "打开 R-Dir": "R-Dir öffnen",
+    "{format} 结构树": "{format}-Strukturbaum",
+    "{format} 预览": "{format}-Vorschau",
+    "{format} 读取失败": "{format} konnte nicht gelesen werden",
+    "{format} 解析失败：{message}{location}": "{format}-Analyse fehlgeschlagen: {message}{location}",
+    "{format} 解析失败，已切换到原文视图。": "{format} konnte nicht analysiert werden – zur Rohansicht gewechselt.",
+    "{format} 解析失败，无法复制": "{format} konnte nicht analysiert werden – Kopieren nicht möglich",
+    "原文已复制": "Rohinhalt kopiert",
+    "复制原文": "Rohinhalt kopieren",
+    "复制子树为 JSON": "Teilbaum als JSON kopieren",
+    "拖动调整列宽（双击按内容自适应）": "Zum Ändern der Spaltenbreite ziehen (Doppelklick passt an den Inhalt an)",
+    "所选列自适应": "Ausgewählte Spalten anpassen",
+    "全部列自适应": "Alle Spalten anpassen",
+    "重置全部列宽": "Alle Spaltenbreiten zurücksetzen"
   },
   "errors": {
     "CANCELLED": "Cancelled",
