@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.38",
+    "version": "0.1.39",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1550,7 +1550,32 @@
     "拖动调整列宽（双击按内容自适应）": "Arraste para redimensionar a coluna (duplo clique ajusta ao conteúdo)",
     "所选列自适应": "Ajustar colunas selecionadas ao conteúdo",
     "全部列自适应": "Ajustar todas as colunas ao conteúdo",
-    "重置全部列宽": "Redefinir todas as larguras de coluna"
+    "重置全部列宽": "Redefinir todas as larguras de coluna",
+    "0 = 不限制": "0 = sem limite",
+    "仅搜索前 {n} 列": "Apenas as primeiras {n} colunas são pesquisadas",
+    "仅显示前 {shown} 条（共 {total} 处）": "Mostrando os primeiros {shown} de {total} resultados",
+    "仍然搜索": "Pesquisar mesmo assim",
+    "以管理员身份运行": "Executar como administrador",
+    "以管理员身份运行失败：{msg}": "Falha ao executar como administrador: {msg}",
+    "全屏": "Tela cheia",
+    "全工作簿 {n} 处匹配": "{n} correspondências na pasta de trabalho",
+    "全表": "Pasta de trabalho",
+    "全量搜索内存上限": "Limite de memória da pesquisa completa",
+    "全量搜索预计占用约 {mb} MB（上限 {limit} MB），建议用 Excel 等软件打开。": "A pesquisa completa deve usar cerca de {mb} MB (limite {limit} MB); abra o arquivo no Excel ou similar.",
+    "单元格": "Célula",
+    "单击选中，双击跳转到对应工作表 / 单元格": "Clique para selecionar, clique duas vezes para ir à planilha / célula",
+    "双击跳转到该单元格": "Clique duas vezes para ir a esta célula",
+    "工作表": "Planilha",
+    "当前": "Atual",
+    "当前工作表 {n} 处匹配": "{n} correspondências na planilha atual",
+    "搜索失败": "Falha na pesquisa",
+    "搜索失败，请换个搜索词重试": "Falha na pesquisa; tente outro termo",
+    "搜索未执行": "Pesquisa não executada",
+    "搜索范围": "Escopo da pesquisa",
+    "用 Excel 打开": "Abrir no Excel",
+    "表格搜索": "Pesquisa em planilhas",
+    "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Ao pesquisar em «Atual / Pasta de trabalho» na pré-visualização de planilhas, o backend primeiro estima a memória da análise completa; acima do limite não analisa e sugere abrir o arquivo no Excel ou similar, com a opção «Pesquisar mesmo assim». Defina 0 para não limitar.",
+    "退出全屏": "Sair da tela cheia"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1586,6 +1611,11 @@
     "SHEET_TOO_LARGE": "Planilha muito grande",
     "SHELLMODE_FAILED": "Falha na integração com o sistema",
     "HOTKEY_CONFLICT": "Win+E indisponível",
-    "EXPLORER_RESTART_FAILED": "Falha ao reiniciar o Explorer"
+    "EXPLORER_RESTART_FAILED": "Falha ao reiniciar o Explorer",
+    "ELEVATE_FAILED": "Falha ao executar como administrador",
+    "NOT_ELEVATED": "O R-Dir não está em execução como administrador",
+    "NOT_SUPPORTED": "Não suportado",
+    "SHEET_QUERY": "Termo de pesquisa vazio",
+    "SHEET_SCOPE": "Escopo de pesquisa inválido"
   }
 }

@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.38",
+    "version": "0.1.39",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1550,7 +1550,32 @@
     "拖动调整列宽（双击按内容自适应）": "Arrastra para redimensionar la columna (doble clic ajusta al contenido)",
     "所选列自适应": "Ajustar columnas seleccionadas al contenido",
     "全部列自适应": "Ajustar todas las columnas al contenido",
-    "重置全部列宽": "Restablecer el ancho de todas las columnas"
+    "重置全部列宽": "Restablecer el ancho de todas las columnas",
+    "0 = 不限制": "0 = sin límite",
+    "仅搜索前 {n} 列": "Solo se buscan las primeras {n} columnas",
+    "仅显示前 {shown} 条（共 {total} 处）": "Se muestran los primeros {shown} de {total} resultados",
+    "仍然搜索": "Buscar de todos modos",
+    "以管理员身份运行": "Ejecutar como administrador",
+    "以管理员身份运行失败：{msg}": "Error al ejecutar como administrador: {msg}",
+    "全屏": "Pantalla completa",
+    "全工作簿 {n} 处匹配": "{n} coincidencias en el libro",
+    "全表": "Libro",
+    "全量搜索内存上限": "Límite de memoria de la búsqueda completa",
+    "全量搜索预计占用约 {mb} MB（上限 {limit} MB），建议用 Excel 等软件打开。": "Se estima que la búsqueda completa usará unos {mb} MB (límite {limit} MB); abra el archivo en Excel o similar.",
+    "单元格": "Celda",
+    "单击选中，双击跳转到对应工作表 / 单元格": "Haga clic para seleccionar y doble clic para saltar a la hoja / celda",
+    "双击跳转到该单元格": "Doble clic para saltar a esta celda",
+    "工作表": "Hoja",
+    "当前": "Actual",
+    "当前工作表 {n} 处匹配": "{n} coincidencias en la hoja actual",
+    "搜索失败": "Error de búsqueda",
+    "搜索失败，请换个搜索词重试": "Error de búsqueda; pruebe con otro término",
+    "搜索未执行": "Búsqueda no ejecutada",
+    "搜索范围": "Ámbito de búsqueda",
+    "用 Excel 打开": "Abrir en Excel",
+    "表格搜索": "Búsqueda en hojas de cálculo",
+    "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Al buscar en «Actual / Libro» en la vista previa de hojas de cálculo, el backend estima primero la memoria del análisis completo; si supera el límite no analiza y sugiere abrir el archivo en Excel o similar, con la opción «Buscar de todos modos». Establezca 0 para no limitar.",
+    "退出全屏": "Salir de pantalla completa"
   },
   "errors": {
     "CANCELLED": "Cancelado",
@@ -1586,6 +1611,11 @@
     "SHEET_TOO_LARGE": "Hoja demasiado grande",
     "SHELLMODE_FAILED": "Error de integración con el sistema",
     "HOTKEY_CONFLICT": "Win+E no está disponible",
-    "EXPLORER_RESTART_FAILED": "No se pudo reiniciar el Explorador"
+    "EXPLORER_RESTART_FAILED": "No se pudo reiniciar el Explorador",
+    "ELEVATE_FAILED": "Error al ejecutar como administrador",
+    "NOT_ELEVATED": "R-Dir no se está ejecutando como administrador",
+    "NOT_SUPPORTED": "No compatible",
+    "SHEET_QUERY": "Término de búsqueda vacío",
+    "SHEET_SCOPE": "Ámbito de búsqueda no válido"
   }
 }

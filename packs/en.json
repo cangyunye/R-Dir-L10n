@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.43",
+    "version": "0.1.44",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1550,7 +1550,32 @@
     "拖动调整列宽（双击按内容自适应）": "Drag to resize the column (double-click to fit content)",
     "所选列自适应": "Fit selected columns",
     "全部列自适应": "Fit all columns",
-    "重置全部列宽": "Reset all column widths"
+    "重置全部列宽": "Reset all column widths",
+    "0 = 不限制": "0 = unlimited",
+    "仅搜索前 {n} 列": "Only the first {n} columns are searched",
+    "仅显示前 {shown} 条（共 {total} 处）": "Showing the first {shown} of {total} matches",
+    "仍然搜索": "Search anyway",
+    "以管理员身份运行": "Run as administrator",
+    "以管理员身份运行失败：{msg}": "Failed to run as administrator: {msg}",
+    "全屏": "Fullscreen",
+    "全工作簿 {n} 处匹配": "{n} matches in workbook",
+    "全表": "Workbook",
+    "全量搜索内存上限": "Full-search memory limit",
+    "全量搜索预计占用约 {mb} MB（上限 {limit} MB），建议用 Excel 等软件打开。": "Full search is estimated to use about {mb} MB (limit {limit} MB); open the file in Excel or similar instead.",
+    "单元格": "Cell",
+    "单击选中，双击跳转到对应工作表 / 单元格": "Click to select; double-click to jump to the sheet / cell",
+    "双击跳转到该单元格": "Double-click to jump to this cell",
+    "工作表": "Sheet",
+    "当前": "Current",
+    "当前工作表 {n} 处匹配": "{n} matches in current sheet",
+    "搜索失败": "Search failed",
+    "搜索失败，请换个搜索词重试": "Search failed; try a different search term",
+    "搜索未执行": "Search not run",
+    "搜索范围": "Search scope",
+    "用 Excel 打开": "Open in Excel",
+    "表格搜索": "Spreadsheet search",
+    "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "When searching \"Current / Workbook\" in a spreadsheet preview, the backend first estimates the memory needed to parse the whole sheet; above the limit it skips parsing and suggests opening the file in Excel or similar, with a \"Search anyway\" option. Set to 0 for no limit.",
+    "退出全屏": "Exit fullscreen"
   },
   "errors": {
     "CANCELLED": "Cancelled",
@@ -1586,6 +1611,11 @@
     "SHEET_TOO_LARGE": "Spreadsheet too large",
     "SHELLMODE_FAILED": "System integration failed",
     "HOTKEY_CONFLICT": "Win+E is unavailable",
-    "EXPLORER_RESTART_FAILED": "Failed to restart Explorer"
+    "EXPLORER_RESTART_FAILED": "Failed to restart Explorer",
+    "ELEVATE_FAILED": "Failed to run as administrator",
+    "NOT_ELEVATED": "R-Dir is not running as administrator",
+    "NOT_SUPPORTED": "Not supported",
+    "SHEET_QUERY": "Empty search term",
+    "SHEET_SCOPE": "Invalid search scope"
   }
 }

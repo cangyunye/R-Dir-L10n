@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.38",
+    "version": "0.1.39",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1550,7 +1550,32 @@
     "拖动调整列宽（双击按内容自适应）": "Zum Ändern der Spaltenbreite ziehen (Doppelklick passt an den Inhalt an)",
     "所选列自适应": "Ausgewählte Spalten anpassen",
     "全部列自适应": "Alle Spalten anpassen",
-    "重置全部列宽": "Alle Spaltenbreiten zurücksetzen"
+    "重置全部列宽": "Alle Spaltenbreiten zurücksetzen",
+    "0 = 不限制": "0 = unbegrenzt",
+    "仅搜索前 {n} 列": "Es werden nur die ersten {n} Spalten durchsucht",
+    "仅显示前 {shown} 条（共 {total} 处）": "Nur die ersten {shown} von {total} Treffern werden angezeigt",
+    "仍然搜索": "Trotzdem suchen",
+    "以管理员身份运行": "Als Administrator ausführen",
+    "以管理员身份运行失败：{msg}": "Ausführen als Administrator fehlgeschlagen: {msg}",
+    "全屏": "Vollbild",
+    "全工作簿 {n} 处匹配": "{n} Treffer in der Arbeitsmappe",
+    "全表": "Arbeitsmappe",
+    "全量搜索内存上限": "Speicherlimit für Vollsuche",
+    "全量搜索预计占用约 {mb} MB（上限 {limit} MB），建议用 Excel 等软件打开。": "Die Vollsuche wird auf etwa {mb} MB geschätzt (Limit {limit} MB); öffnen Sie die Datei stattdessen in Excel oder einem ähnlichen Programm.",
+    "单元格": "Zelle",
+    "单击选中，双击跳转到对应工作表 / 单元格": "Klicken zum Auswählen, doppelklicken zum Springen zum Blatt / zur Zelle",
+    "双击跳转到该单元格": "Doppelklicken, um zu dieser Zelle zu springen",
+    "工作表": "Blatt",
+    "当前": "Aktuell",
+    "当前工作表 {n} 处匹配": "{n} Treffer im aktuellen Blatt",
+    "搜索失败": "Suche fehlgeschlagen",
+    "搜索失败，请换个搜索词重试": "Suche fehlgeschlagen; versuchen Sie einen anderen Suchbegriff",
+    "搜索未执行": "Suche nicht ausgeführt",
+    "搜索范围": "Suchbereich",
+    "用 Excel 打开": "In Excel öffnen",
+    "表格搜索": "Tabellensuche",
+    "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Bei der Suche „Aktuell / Arbeitsmappe“ in der Tabellenvorschau schätzt das Backend zuerst den Speicherbedarf der vollständigen Analyse; über dem Limit wird nicht analysiert, sondern der Hinweis gegeben, die Datei in Excel oder einem ähnlichen Programm zu öffnen – mit der Option „Trotzdem suchen“. 0 bedeutet unbegrenzt.",
+    "退出全屏": "Vollbild beenden"
   },
   "errors": {
     "CANCELLED": "Cancelled",
@@ -1586,6 +1611,11 @@
     "SHEET_TOO_LARGE": "Tabellenblatt zu groß",
     "SHELLMODE_FAILED": "Systemintegration fehlgeschlagen",
     "HOTKEY_CONFLICT": "Win+E ist nicht verfügbar",
-    "EXPLORER_RESTART_FAILED": "Explorer konnte nicht neu gestartet werden"
+    "EXPLORER_RESTART_FAILED": "Explorer konnte nicht neu gestartet werden",
+    "ELEVATE_FAILED": "Ausführen als Administrator fehlgeschlagen",
+    "NOT_ELEVATED": "R-Dir läuft nicht als Administrator",
+    "NOT_SUPPORTED": "Nicht unterstützt",
+    "SHEET_QUERY": "Leerer Suchbegriff",
+    "SHEET_SCOPE": "Ungültiger Suchbereich"
   }
 }
