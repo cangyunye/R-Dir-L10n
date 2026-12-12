@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.44",
+    "version": "0.1.45",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1575,7 +1575,13 @@
     "用 Excel 打开": "Open in Excel",
     "表格搜索": "Spreadsheet search",
     "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "When searching \"Current / Workbook\" in a spreadsheet preview, the backend first estimates the memory needed to parse the whole sheet; above the limit it skips parsing and suggests opening the file in Excel or similar, with a \"Search anyway\" option. Set to 0 for no limit.",
-    "退出全屏": "Exit fullscreen"
+    "退出全屏": "Exit fullscreen",
+    "表格预览配色": "Spreadsheet colors",
+    "经典": "Classic",
+    "跟随调色盘": "Follow palette",
+    "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Classic: the spreadsheet preview uses its own fixed light / dark palettes. Follow palette: the accent, selection and surfaces are derived from the current theme (including theme packs); with no theme pack selected, the built-in colors are used.",
+    "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} rows × {cols} cols",
+    "无匹配项": "No matches"
   },
   "errors": {
     "CANCELLED": "Cancelled",

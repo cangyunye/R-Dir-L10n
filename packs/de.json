@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1575,7 +1575,13 @@
     "用 Excel 打开": "In Excel öffnen",
     "表格搜索": "Tabellensuche",
     "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Bei der Suche „Aktuell / Arbeitsmappe“ in der Tabellenvorschau schätzt das Backend zuerst den Speicherbedarf der vollständigen Analyse; über dem Limit wird nicht analysiert, sondern der Hinweis gegeben, die Datei in Excel oder einem ähnlichen Programm zu öffnen – mit der Option „Trotzdem suchen“. 0 bedeutet unbegrenzt.",
-    "退出全屏": "Vollbild beenden"
+    "退出全屏": "Vollbild beenden",
+    "表格预览配色": "Tabellenfarben",
+    "经典": "Klassisch",
+    "跟随调色盘": "Palette folgen",
+    "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Klassisch: Die Tabellenvorschau nutzt ihre eigenen festen Paletten für Hell / Dunkel. Palette folgen: Akzent, Auswahl und Flächen werden aus dem aktuellen Design (einschließlich Designpaketen) abgeleitet; ist kein Designpaket gewählt, gelten die integrierten Farben.",
+    "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} Zeilen × {cols} Spalten",
+    "无匹配项": "Keine Treffer"
   },
   "errors": {
     "CANCELLED": "Cancelled",

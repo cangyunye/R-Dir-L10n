@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1575,7 +1575,13 @@
     "用 Excel 打开": "Abrir en Excel",
     "表格搜索": "Búsqueda en hojas de cálculo",
     "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Al buscar en «Actual / Libro» en la vista previa de hojas de cálculo, el backend estima primero la memoria del análisis completo; si supera el límite no analiza y sugiere abrir el archivo en Excel o similar, con la opción «Buscar de todos modos». Establezca 0 para no limitar.",
-    "退出全屏": "Salir de pantalla completa"
+    "退出全屏": "Salir de pantalla completa",
+    "表格预览配色": "Colores de las hojas",
+    "经典": "Clásico",
+    "跟随调色盘": "Seguir la paleta",
+    "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Clásico: la vista previa de hojas usa sus propias paletas fijas clara / oscura. Seguir la paleta: el color de énfasis, la selección y las superficies se derivan del tema actual (incluidos los paquetes de tema); sin paquete de tema seleccionado se usan los colores integrados.",
+    "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} filas × {cols} columnas",
+    "无匹配项": "Sin coincidencias"
   },
   "errors": {
     "CANCELLED": "Cancelado",

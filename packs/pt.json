@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1575,7 +1575,13 @@
     "用 Excel 打开": "Abrir no Excel",
     "表格搜索": "Pesquisa em planilhas",
     "表格预览搜索「当前 / 全表」时，后端会先估算整表解析占用；超过上限不解析，提示改用 Excel 等软件打开，也可在提示里选择「仍然搜索」。设为 0 表示不限制。": "Ao pesquisar em «Atual / Pasta de trabalho» na pré-visualização de planilhas, o backend primeiro estima a memória da análise completa; acima do limite não analisa e sugere abrir o arquivo no Excel ou similar, com a opção «Pesquisar mesmo assim». Defina 0 para não limitar.",
-    "退出全屏": "Sair da tela cheia"
+    "退出全屏": "Sair da tela cheia",
+    "表格预览配色": "Cores da planilha",
+    "经典": "Clássico",
+    "跟随调色盘": "Seguir a paleta",
+    "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Clássico: a prévia de planilhas usa suas próprias paletas fixas clara / escura. Seguir a paleta: a cor de destaque, a seleção e as superfícies são derivadas do tema atual (incluindo pacotes de tema); sem pacote de tema selecionado, são usadas as cores integradas.",
+    "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} linhas × {cols} colunas",
+    "无匹配项": "Nenhuma correspondência"
   },
   "errors": {
     "CANCELLED": "Cancelado",
