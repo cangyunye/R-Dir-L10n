@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.45",
+    "version": "0.1.46",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1581,7 +1581,8 @@
     "跟随调色盘": "Follow palette",
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Classic: the spreadsheet preview uses its own fixed light / dark palettes. Follow palette: the accent, selection and surfaces are derived from the current theme (including theme packs); with no theme pack selected, the built-in colors are used.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} rows × {cols} cols",
-    "无匹配项": "No matches"
+    "无匹配项": "No matches",
+    "剪贴板中没有可粘贴的文件": "No files to paste in the clipboard"
   },
   "errors": {
     "CANCELLED": "Cancelled",

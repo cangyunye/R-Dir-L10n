@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.40",
+    "version": "0.1.41",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1581,7 +1581,8 @@
     "跟随调色盘": "Palette folgen",
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Klassisch: Die Tabellenvorschau nutzt ihre eigenen festen Paletten für Hell / Dunkel. Palette folgen: Akzent, Auswahl und Flächen werden aus dem aktuellen Design (einschließlich Designpaketen) abgeleitet; ist kein Designpaket gewählt, gelten die integrierten Farben.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} Zeilen × {cols} Spalten",
-    "无匹配项": "Keine Treffer"
+    "无匹配项": "Keine Treffer",
+    "剪贴板中没有可粘贴的文件": "Die Zwischenablage enthält keine Dateien zum Einfügen"
   },
   "errors": {
     "CANCELLED": "Cancelled",

@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.40",
+    "version": "0.1.41",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1581,7 +1581,8 @@
     "跟随调色盘": "Seguir a paleta",
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Clássico: a prévia de planilhas usa suas próprias paletas fixas clara / escura. Seguir a paleta: a cor de destaque, a seleção e as superfícies são derivadas do tema atual (incluindo pacotes de tema); sem pacote de tema selecionado, são usadas as cores integradas.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} linhas × {cols} colunas",
-    "无匹配项": "Nenhuma correspondência"
+    "无匹配项": "Nenhuma correspondência",
+    "剪贴板中没有可粘贴的文件": "A área de transferência não contém arquivos para colar"
   },
   "errors": {
     "CANCELLED": "Cancelado",
