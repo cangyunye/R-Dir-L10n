@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.41",
+    "version": "0.1.42",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -745,7 +745,6 @@
     "已生成 {name}": "{name} erstellt",
     "已解压到 {name}（{n} 项）": "Nach {name} entpackt ({n} Einträge)",
     "归档密码": "Archivpasswort",
-    "当前版本 v{cur}。是否前往下载页获取新版本？": "Aktuelle Version v{cur}. Zur Downloadseite wechseln, um die neue Version zu erhalten?",
     "当前目录已存在同名文件夹：{preview}\n\n「覆盖」保留原文件夹，递归覆盖其中的同名内容；「新增目录」复制为自动命名的新文件夹（如「xx (2)」）；取消则跳过这些文件夹。": "Am Ziel existiert bereits ein Ordner mit demselben Namen: {preview}\n\n„Überschreiben“ behält den vorhandenen Ordner und überschreibt gleichnamige Inhalte rekursiv; „Neuer Ordner“ kopiert als automatisch benannten neuen Ordner (z. B. „xx (2)“); Abbrechen überspringt diese Ordner.",
     "快速访问最多添加 {n} 个，已达上限": "Schnellzugriff ist auf {n} Einträge begrenzt – Limit erreicht",
     "打开 Git 工具失败：{msg}": "Git-Werkzeug konnte nicht geöffnet werden: {msg}",
@@ -754,7 +753,6 @@
     "打开使用指南失败：{msg}": "Benutzerhandbuch konnte nicht geöffnet werden: {msg}",
     "打开失败：{msg}": "Öffnen fehlgeschlagen: {msg}",
     "打开终端失败：{msg}": "Terminal konnte nicht geöffnet werden: {msg}",
-    "拖动调整名称列宽（双击恢复自动）": "Zum Ändern der Breite der Namensspalte ziehen (Doppelklick setzt zurück)",
     "撤销失败：{msg}": "Rückgängig fehlgeschlagen: {msg}",
     "放大": "Vergrößern",
     "文件夹（Enter 进入）": "Ordner (Eingabetaste zum Öffnen)",
@@ -1582,7 +1580,18 @@
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Klassisch: Die Tabellenvorschau nutzt ihre eigenen festen Paletten für Hell / Dunkel. Palette folgen: Akzent, Auswahl und Flächen werden aus dem aktuellen Design (einschließlich Designpaketen) abgeleitet; ist kein Designpaket gewählt, gelten die integrierten Farben.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} Zeilen × {cols} Spalten",
     "无匹配项": "Keine Treffer",
-    "剪贴板中没有可粘贴的文件": "Die Zwischenablage enthält keine Dateien zum Einfügen"
+    "剪贴板中没有可粘贴的文件": "Die Zwischenablage enthält keine Dateien zum Einfügen",
+    "前往下载页": "Zur Downloadseite",
+    "当前为绿色版（便携模式），请前往下载页下载新版压缩包并手动替换。": "Dies ist die portable Version. Bitte lade auf der Downloadseite das neue Paket herunter und ersetze es manuell.",
+    "当前平台无法自动安装更新，是否前往下载页获取新版本？": "Auf dieser Plattform ist keine automatische Aktualisierung möglich. Zur Downloadseite wechseln, um die neue Version zu erhalten?",
+    "当前版本 v{cur}。{reason}": "Aktuelle Version v{cur}. {reason}",
+    "当前版本 v{cur}。是否立即从 GitHub 下载并安装 v{ver}？安装完成后应用将自动重启。": "Aktuelle Version v{cur}. Jetzt v{ver} von GitHub herunterladen und installieren? Die App startet nach der Installation automatisch neu.",
+    "更新失败：{msg}": "Update fehlgeschlagen: {msg}",
+    "正在下载更新…": "Update wird heruntergeladen…",
+    "正在下载更新… {pct}%": "Update wird heruntergeladen… {pct}%",
+    "正在安装更新，完成后将自动重启…": "Update wird installiert, die App startet danach automatisch neu…",
+    "正在更新到 v{ver}": "Update auf v{ver}",
+    "立即更新": "Jetzt aktualisieren"
   },
   "errors": {
     "CANCELLED": "Cancelled",

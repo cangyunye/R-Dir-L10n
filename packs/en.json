@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.46",
+    "version": "0.1.47",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -745,7 +745,6 @@
     "已生成 {name}": "Created {name}",
     "已解压到 {name}（{n} 项）": "Extracted to {name} ({n} items)",
     "归档密码": "Archive password",
-    "当前版本 v{cur}。是否前往下载页获取新版本？": "Current version v{cur}. Go to the downloads page for the new version?",
     "当前目录已存在同名文件夹：{preview}\n\n「覆盖」保留原文件夹，递归覆盖其中的同名内容；「新增目录」复制为自动命名的新文件夹（如「xx (2)」）；取消则跳过这些文件夹。": "A folder with the same name already exists in the target: {preview}\n\n“Overwrite” keeps the existing folder and recursively overwrites same-named contents; “New folder” copies as an auto-named new folder (e.g. “xx (2)”); Cancel skips these folders.",
     "快速访问最多添加 {n} 个，已达上限": "Quick Access is limited to {n} items — limit reached",
     "打开 Git 工具失败：{msg}": "Failed to open Git tool: {msg}",
@@ -754,7 +753,6 @@
     "打开使用指南失败：{msg}": "Failed to open the user guide: {msg}",
     "打开失败：{msg}": "Failed to open: {msg}",
     "打开终端失败：{msg}": "Failed to open terminal: {msg}",
-    "拖动调整名称列宽（双击恢复自动）": "Drag to resize the Name column (double-click to reset)",
     "撤销失败：{msg}": "Undo failed: {msg}",
     "放大": "Zoom in",
     "文件夹（Enter 进入）": "Folder (Enter to open)",
@@ -1582,7 +1580,18 @@
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Classic: the spreadsheet preview uses its own fixed light / dark palettes. Follow palette: the accent, selection and surfaces are derived from the current theme (including theme packs); with no theme pack selected, the built-in colors are used.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} rows × {cols} cols",
     "无匹配项": "No matches",
-    "剪贴板中没有可粘贴的文件": "No files to paste in the clipboard"
+    "剪贴板中没有可粘贴的文件": "No files to paste in the clipboard",
+    "前往下载页": "Go to download page",
+    "当前为绿色版（便携模式），请前往下载页下载新版压缩包并手动替换。": "This is the portable version. Go to the download page to download the new package and replace it manually.",
+    "当前平台无法自动安装更新，是否前往下载页获取新版本？": "Automatic updates are not available on this platform. Go to the download page for the new version?",
+    "当前版本 v{cur}。{reason}": "Current version v{cur}. {reason}",
+    "当前版本 v{cur}。是否立即从 GitHub 下载并安装 v{ver}？安装完成后应用将自动重启。": "Current version v{cur}. Download and install v{ver} from GitHub now? The app will restart automatically after installation.",
+    "更新失败：{msg}": "Update failed: {msg}",
+    "正在下载更新…": "Downloading update…",
+    "正在下载更新… {pct}%": "Downloading update… {pct}%",
+    "正在安装更新，完成后将自动重启…": "Installing update, the app will restart automatically…",
+    "正在更新到 v{ver}": "Updating to v{ver}",
+    "立即更新": "Update now"
   },
   "errors": {
     "CANCELLED": "Cancelled",

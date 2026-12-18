@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.41",
+    "version": "0.1.42",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -745,7 +745,6 @@
     "已生成 {name}": "{name} criado",
     "已解压到 {name}（{n} 项）": "Extraído para {name} ({n} itens)",
     "归档密码": "Senha do arquivo compactado",
-    "当前版本 v{cur}。是否前往下载页获取新版本？": "Versão atual v{cur}. Ir à página de downloads para a nova versão?",
     "当前目录已存在同名文件夹：{preview}\n\n「覆盖」保留原文件夹，递归覆盖其中的同名内容；「新增目录」复制为自动命名的新文件夹（如「xx (2)」）；取消则跳过这些文件夹。": "Já existe uma pasta de mesmo nome no destino: {preview}\n\n“Sobrescrever” mantém a pasta existente e sobrescreve recursivamente o conteúdo de mesmo nome; “Nova pasta” copia como uma nova pasta com nome automático (ex.: “xx (2)”); Cancelar pula essas pastas.",
     "快速访问最多添加 {n} 个，已达上限": "O acesso rápido é limitado a {n} itens — limite atingido",
     "打开 Git 工具失败：{msg}": "Falha ao abrir ferramenta Git: {msg}",
@@ -754,7 +753,6 @@
     "打开使用指南失败：{msg}": "Falha ao abrir o guia do usuário: {msg}",
     "打开失败：{msg}": "Falha ao abrir: {msg}",
     "打开终端失败：{msg}": "Falha ao abrir terminal: {msg}",
-    "拖动调整名称列宽（双击恢复自动）": "Arraste para redimensionar a coluna Nome (duplo clique restaura)",
     "撤销失败：{msg}": "Falha ao desfazer: {msg}",
     "放大": "Ampliar",
     "文件夹（Enter 进入）": "Pasta (Enter para abrir)",
@@ -1582,7 +1580,18 @@
     "经典：表格预览自带浅 / 深固定调色板。跟随调色盘：强调色、选区与表面由当前主题（含主题包）派生，未选主题包时跟随内置配色。": "Clássico: a prévia de planilhas usa suas próprias paletas fixas clara / escura. Seguir a paleta: a cor de destaque, a seleção e as superfícies são derivadas do tema atual (incluindo pacotes de tema); sem pacote de tema selecionado, são usadas as cores integradas.",
     "{loaded}/{total} 行 × {cols} 列": "{loaded}/{total} linhas × {cols} colunas",
     "无匹配项": "Nenhuma correspondência",
-    "剪贴板中没有可粘贴的文件": "A área de transferência não contém arquivos para colar"
+    "剪贴板中没有可粘贴的文件": "A área de transferência não contém arquivos para colar",
+    "前往下载页": "Ir para a página de downloads",
+    "当前为绿色版（便携模式），请前往下载页下载新版压缩包并手动替换。": "Esta é a versão portátil. Acesse a página de downloads para baixar o novo pacote e substituí-lo manualmente.",
+    "当前平台无法自动安装更新，是否前往下载页获取新版本？": "Não é possível instalar atualizações automáticas nesta plataforma. Ir para a página de downloads para obter a nova versão?",
+    "当前版本 v{cur}。{reason}": "Versão atual v{cur}. {reason}",
+    "当前版本 v{cur}。是否立即从 GitHub 下载并安装 v{ver}？安装完成后应用将自动重启。": "Versão atual v{cur}. Baixar e instalar v{ver} do GitHub agora? O aplicativo será reiniciado automaticamente após a instalação.",
+    "更新失败：{msg}": "Falha na atualização: {msg}",
+    "正在下载更新…": "Baixando atualização…",
+    "正在下载更新… {pct}%": "Baixando atualização… {pct}%",
+    "正在安装更新，完成后将自动重启…": "Instalando atualização, o aplicativo será reiniciado automaticamente…",
+    "正在更新到 v{ver}": "Atualizando para v{ver}",
+    "立即更新": "Atualizar agora"
   },
   "errors": {
     "CANCELLED": "Cancelado",
