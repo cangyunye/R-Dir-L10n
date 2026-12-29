@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.46",
+    "version": "0.1.47",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1726,7 +1726,16 @@
     "打开 Git 窗口": "Abrir janela do Git",
     "打开 Git 窗口（{key}）": "Abrir janela do Git ({key})",
     "筛选标签页": "Filtrar abas",
-    "筛选标签页…": "Filtrar abas…"
+    "筛选标签页…": "Filtrar abas…",
+    "加载中…": "Carregando…",
+    "加载更新日志失败：{msg}": "Falha ao carregar o changelog: {msg}",
+    "发布于 {date}": "Lançado em {date}",
+    "在 GitHub 查看": "Ver no GitHub",
+    "已显示全部版本": "Todas as versões exibidas",
+    "打开更新日志失败：{msg}": "Falha ao abrir o changelog: {msg}",
+    "更新日志": "Changelog",
+    "最近 {n} 个版本已随应用内置，更早版本从 GitHub 加载。": "As últimas {n} versões estão incluídas no app; versões mais antigas são carregadas do GitHub.",
+    "此版本仅包含内部改进": "Esta versão contém apenas melhorias internas."
   },
   "errors": {
     "CANCELLED": "Cancelado",

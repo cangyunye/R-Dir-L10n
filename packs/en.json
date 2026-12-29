@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.51",
+    "version": "0.1.52",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1726,7 +1726,16 @@
     "打开 Git 窗口": "Open Git window",
     "打开 Git 窗口（{key}）": "Open Git window ({key})",
     "筛选标签页": "Filter tabs",
-    "筛选标签页…": "Filter tabs…"
+    "筛选标签页…": "Filter tabs…",
+    "加载中…": "Loading…",
+    "加载更新日志失败：{msg}": "Failed to load changelog: {msg}",
+    "发布于 {date}": "Released {date}",
+    "在 GitHub 查看": "View on GitHub",
+    "已显示全部版本": "All versions shown",
+    "打开更新日志失败：{msg}": "Failed to open changelog: {msg}",
+    "更新日志": "Changelog",
+    "最近 {n} 个版本已随应用内置，更早版本从 GitHub 加载。": "The latest {n} versions are bundled with the app; older versions are loaded from GitHub.",
+    "此版本仅包含内部改进": "This version contains internal improvements only."
   },
   "errors": {
     "CANCELLED": "Cancelled",
