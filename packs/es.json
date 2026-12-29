@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.45",
+    "version": "0.1.46",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1292,16 +1292,8 @@
     "已粘贴": "Pegado",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Clic para contraer/expandir el grupo; clic derecho para renombrarlo; arrastra un servidor al nombre del grupo para reagrupar",
     "类型：{t}": "Tipo: {t}",
-    "已暂存新增": "Adición en staging",
-    "已暂存修改": "Modificación en staging",
-    "已暂存删除": "Eliminación en staging",
-    "已暂存的重命名": "Renombrado en staging",
-    "未暂存的修改": "Modificación sin staging",
-    "未暂存的删除": "Eliminación sin staging",
-    "子目录有改动": "Cambios en subcarpetas",
     "两个文件相同，无差异": "Los archivos son idénticos: sin diferencias",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Archivo binario: la comparación de texto no está disponible (el diff solo contiene una línea de Binary files)",
-    "Git 状态": "Estado de Git",
     "展示位置": "Posición de visualización",
     "侧边栏": "Panel lateral",
     "居中大窗": "Ventana centrada",
@@ -1728,7 +1720,13 @@
     "此标签仅在本地恢复，尚未建立任何网络连接。": "Esta pestaña solo se restauró localmente; aún no se ha establecido ninguna conexión de red.",
     "移动到此处（按住 {key} 复制）": "Mover aquí (mantén {key} para copiar)",
     "连接失败": "Error de conexión",
-    "重新连接": "Reconectar"
+    "重新连接": "Reconectar",
+    "全部标签（{key}）": "Todas las pestañas ({key})",
+    "全部标签（快速切换标签）": "Todas las pestañas (cambio rápido de pestaña)",
+    "打开 Git 窗口": "Abrir ventana de Git",
+    "打开 Git 窗口（{key}）": "Abrir ventana de Git ({key})",
+    "筛选标签页": "Filtrar pestañas",
+    "筛选标签页…": "Filtrar pestañas…"
   },
   "errors": {
     "CANCELLED": "Cancelado",

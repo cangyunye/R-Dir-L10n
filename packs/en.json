@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.50",
+    "version": "0.1.51",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1292,16 +1292,8 @@
     "已粘贴": "Pasted",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Click to collapse/expand a group; right-click to rename it; drag a server onto a group name to regroup",
     "类型：{t}": "Type: {t}",
-    "已暂存新增": "Staged addition",
-    "已暂存修改": "Staged modification",
-    "已暂存删除": "Staged deletion",
-    "已暂存的重命名": "Staged rename",
-    "未暂存的修改": "Unstaged modification",
-    "未暂存的删除": "Unstaged deletion",
-    "子目录有改动": "Changes in subdirectories",
     "两个文件相同，无差异": "Files are identical — no differences",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Binary file — text comparison not supported (diff contains only a Binary-files line)",
-    "Git 状态": "Git status",
     "展示位置": "Display position",
     "侧边栏": "Side panel",
     "居中大窗": "Centered window",
@@ -1728,7 +1720,13 @@
     "此标签仅在本地恢复，尚未建立任何网络连接。": "This tab was restored locally only; no network connection has been established.",
     "移动到此处（按住 {key} 复制）": "Move here (hold {key} to copy)",
     "连接失败": "Connection failed",
-    "重新连接": "Reconnect"
+    "重新连接": "Reconnect",
+    "全部标签（{key}）": "All tabs ({key})",
+    "全部标签（快速切换标签）": "All tabs (quick tab switcher)",
+    "打开 Git 窗口": "Open Git window",
+    "打开 Git 窗口（{key}）": "Open Git window ({key})",
+    "筛选标签页": "Filter tabs",
+    "筛选标签页…": "Filter tabs…"
   },
   "errors": {
     "CANCELLED": "Cancelled",

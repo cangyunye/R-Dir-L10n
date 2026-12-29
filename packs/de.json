@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.45",
+    "version": "0.1.46",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1292,16 +1292,8 @@
     "已粘贴": "Eingefügt",
     "点击折叠/展开分组；右键重命名分组，把服务器拖到分组名上可换组": "Klicken zum Ein-/Ausklappen der Gruppe; Rechtsklick zum Umbenennen; Server auf einen Gruppennamen ziehen zum Umsortieren",
     "类型：{t}": "Typ: {t}",
-    "已暂存新增": "Staged: neue Datei",
-    "已暂存修改": "Staged: Änderung",
-    "已暂存删除": "Staged: Löschung",
-    "已暂存的重命名": "Staged: Umbenennung",
-    "未暂存的修改": "Unstaged: Änderung",
-    "未暂存的删除": "Unstaged: Löschung",
-    "子目录有改动": "Änderungen in Unterordnern",
     "两个文件相同，无差异": "Dateien sind identisch — keine Unterschiede",
     "二进制文件不支持文本比较（diff 里只有 Binary files 说明行）": "Binärdatei — Textvergleich nicht unterstützt (Diff enthält nur eine Binary-files-Zeile)",
-    "Git 状态": "Git-Status",
     "展示位置": "Anzeigeposition",
     "侧边栏": "Seitenleiste",
     "居中大窗": "Zentriertes Fenster",
@@ -1728,7 +1720,13 @@
     "此标签仅在本地恢复，尚未建立任何网络连接。": "Dieser Tab wurde nur lokal wiederhergestellt; es wurde keine Netzwerkverbindung hergestellt.",
     "移动到此处（按住 {key} 复制）": "Hierher verschieben ({key} gedrückt halten zum Kopieren)",
     "连接失败": "Verbindung fehlgeschlagen",
-    "重新连接": "Erneut verbinden"
+    "重新连接": "Erneut verbinden",
+    "全部标签（{key}）": "Alle Tabs ({key})",
+    "全部标签（快速切换标签）": "Alle Tabs (schneller Tab-Wechsel)",
+    "打开 Git 窗口": "Git-Fenster öffnen",
+    "打开 Git 窗口（{key}）": "Git-Fenster öffnen ({key})",
+    "筛选标签页": "Tabs filtern",
+    "筛选标签页…": "Tabs filtern…"
   },
   "errors": {
     "CANCELLED": "Cancelled",
