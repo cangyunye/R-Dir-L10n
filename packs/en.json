@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.49",
+    "version": "0.1.50",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -711,7 +711,6 @@
     "与基准是同一个文件，无需比较": "Same file as the base — nothing to compare",
     "以后再说": "Later",
     "以明文保存的服务器密码": "server passwords saved in plain text",
-    "会话未恢复：SFTP 需要验证（{msg}）": "Session not restored: SFTP requires verification ({msg})",
     "保存会话失败：{msg}": "Failed to save session: {msg}",
     "保存启动参数失败：{msg}": "Failed to save launch arguments: {msg}",
     "保存扩展名失败：{msg}": "Failed to save extensions: {msg}",
@@ -732,7 +731,6 @@
     "向下还原": "Restore down",
     "在对侧创建目录失败：{msg}": "Failed to create folder on the other side: {msg}",
     "在浏览器中打开": "Open in browser",
-    "复制到此处（按住 {key} 切换移动）": "Copy here (hold {key} to move)",
     "密码不正确，请重试": "Incorrect password, try again",
     "密码错误，请重试": "Wrong password — try again",
     "导入": "Import",
@@ -785,7 +783,6 @@
     "目标目录已有同名条目：{name}\n{size}": "The target folder already has: {name}\n{size}",
     "确定删除「{name}」？": "Remove “{name}”?",
     "移入回收站失败": "Move to trash failed",
-    "移动到此处": "Move here",
     "移除常用工具失败：{msg}": "Failed to remove quick tool: {msg}",
     "缩小": "Zoom out",
     "覆盖上传": "Overwrite upload",
@@ -1722,7 +1719,16 @@
     "不是 Git 仓库：{path}": "Not a Git repository: {path}",
     "点击查看 Git 历史": "Click to view the Git history",
     "已添加 {n} 项到「{name}」": "Added {n} item(s) to “{name}”",
-    "所选项目已在「{name}」中": "Selected items are already in “{name}”"
+    "所选项目已在「{name}」中": "Selected items are already in “{name}”",
+    "会话已恢复": "Session restored",
+    "复制到此处": "Copy here",
+    "无法连接「{server}」，是否重新连接？": "Could not connect to \"{server}\". Reconnect?",
+    "正在连接…": "Connecting…",
+    "正在连接「{server}」…": "Connecting to \"{server}\"…",
+    "此标签仅在本地恢复，尚未建立任何网络连接。": "This tab was restored locally only; no network connection has been established.",
+    "移动到此处（按住 {key} 复制）": "Move here (hold {key} to copy)",
+    "连接失败": "Connection failed",
+    "重新连接": "Reconnect"
   },
   "errors": {
     "CANCELLED": "Cancelled",

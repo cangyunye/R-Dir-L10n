@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.44",
+    "version": "0.1.45",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -711,7 +711,6 @@
     "与基准是同一个文件，无需比较": "Dieselbe Datei wie die Basis – kein Vergleich nötig",
     "以后再说": "Später",
     "以明文保存的服务器密码": "im Klartext gespeicherte Serverpasswörter",
-    "会话未恢复：SFTP 需要验证（{msg}）": "Sitzung nicht wiederhergestellt: SFTP erfordert Überprüfung ({msg})",
     "保存会话失败：{msg}": "Sitzung konnte nicht gespeichert werden: {msg}",
     "保存启动参数失败：{msg}": "Startargumente konnten nicht gespeichert werden: {msg}",
     "保存扩展名失败：{msg}": "Erweiterungen konnten nicht gespeichert werden: {msg}",
@@ -732,7 +731,6 @@
     "向下还原": "Nach unten wiederherstellen",
     "在对侧创建目录失败：{msg}": "Ordner auf der anderen Seite konnte nicht erstellt werden: {msg}",
     "在浏览器中打开": "Im Browser öffnen",
-    "复制到此处（按住 {key} 切换移动）": "Hierher kopieren ({key} gedrückt halten zum Verschieben)",
     "密码不正确，请重试": "Passwort ist falsch, bitte erneut versuchen",
     "密码错误，请重试": "Falsches Passwort – bitte erneut versuchen",
     "导入": "Importieren",
@@ -785,7 +783,6 @@
     "目标目录已有同名条目：{name}\n{size}": "Der Zielordner enthält bereits: {name}\n{size}",
     "确定删除「{name}」？": "„{name}“ entfernen?",
     "移入回收站失败": "Verschieben in den Papierkorb fehlgeschlagen",
-    "移动到此处": "Hierher verschieben",
     "移除常用工具失败：{msg}": "Schnellwerkzeug konnte nicht entfernt werden: {msg}",
     "缩小": "Verkleinern",
     "覆盖上传": "Upload überschreiben",
@@ -1722,7 +1719,16 @@
     "不是 Git 仓库：{path}": "Kein Git-Repository: {path}",
     "点击查看 Git 历史": "Klicken für den Git-Verlauf",
     "已添加 {n} 项到「{name}」": "{n} Element(e) zu „{name}“ hinzugefügt",
-    "所选项目已在「{name}」中": "Ausgewählte Elemente sind bereits in „{name}“"
+    "所选项目已在「{name}」中": "Ausgewählte Elemente sind bereits in „{name}“",
+    "会话已恢复": "Sitzung wiederhergestellt",
+    "复制到此处": "Hierher kopieren",
+    "无法连接「{server}」，是否重新连接？": "Verbindung zu „{server}“ fehlgeschlagen. Erneut verbinden?",
+    "正在连接…": "Verbinden…",
+    "正在连接「{server}」…": "Verbindung zu „{server}“ wird hergestellt…",
+    "此标签仅在本地恢复，尚未建立任何网络连接。": "Dieser Tab wurde nur lokal wiederhergestellt; es wurde keine Netzwerkverbindung hergestellt.",
+    "移动到此处（按住 {key} 复制）": "Hierher verschieben ({key} gedrückt halten zum Kopieren)",
+    "连接失败": "Verbindung fehlgeschlagen",
+    "重新连接": "Erneut verbinden"
   },
   "errors": {
     "CANCELLED": "Cancelled",

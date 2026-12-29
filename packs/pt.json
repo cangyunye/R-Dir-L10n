@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.44",
+    "version": "0.1.45",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -711,7 +711,6 @@
     "与基准是同一个文件，无需比较": "É o mesmo arquivo da base — nada a comparar",
     "以后再说": "Depois",
     "以明文保存的服务器密码": "senhas de servidor salvas em texto plano",
-    "会话未恢复：SFTP 需要验证（{msg}）": "Sessão não restaurada: SFTP exige verificação ({msg})",
     "保存会话失败：{msg}": "Falha ao salvar a sessão: {msg}",
     "保存启动参数失败：{msg}": "Falha ao salvar argumentos de inicialização: {msg}",
     "保存扩展名失败：{msg}": "Falha ao salvar extensões: {msg}",
@@ -732,7 +731,6 @@
     "向下还原": "Restaurar",
     "在对侧创建目录失败：{msg}": "Falha ao criar pasta no outro lado: {msg}",
     "在浏览器中打开": "Abrir no navegador",
-    "复制到此处（按住 {key} 切换移动）": "Copiar aqui (segure {key} para mover)",
     "密码不正确，请重试": "Senha incorreta, tente novamente",
     "密码错误，请重试": "Senha errada — tente novamente",
     "导入": "Importar",
@@ -785,7 +783,6 @@
     "目标目录已有同名条目：{name}\n{size}": "A pasta de destino já tem: {name}\n{size}",
     "确定删除「{name}」？": "Remover “{name}”?",
     "移入回收站失败": "Falha ao mover para a lixeira",
-    "移动到此处": "Mover para cá",
     "移除常用工具失败：{msg}": "Falha ao remover ferramenta rápida: {msg}",
     "缩小": "Reduzir",
     "覆盖上传": "Sobrescrever upload",
@@ -1722,7 +1719,16 @@
     "不是 Git 仓库：{path}": "Não é um repositório Git: {path}",
     "点击查看 Git 历史": "Clique para ver o histórico do Git",
     "已添加 {n} 项到「{name}」": "{n} item(ns) adicionado(s) a “{name}”",
-    "所选项目已在「{name}」中": "Os itens selecionados já estão em “{name}”"
+    "所选项目已在「{name}」中": "Os itens selecionados já estão em “{name}”",
+    "会话已恢复": "Sessão restaurada",
+    "复制到此处": "Copiar aqui",
+    "无法连接「{server}」，是否重新连接？": "Não foi possível conectar a \"{server}\". Reconectar?",
+    "正在连接…": "Conectando…",
+    "正在连接「{server}」…": "Conectando a \"{server}\"…",
+    "此标签仅在本地恢复，尚未建立任何网络连接。": "Esta aba foi restaurada apenas localmente; nenhuma conexão de rede foi estabelecida.",
+    "移动到此处（按住 {key} 复制）": "Mover para cá (segure {key} para copiar)",
+    "连接失败": "Falha na conexão",
+    "重新连接": "Reconectar"
   },
   "errors": {
     "CANCELLED": "Cancelado",

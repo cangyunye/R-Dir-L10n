@@ -2,7 +2,7 @@
   "meta": {
     "id": "es",
     "name": "Español",
-    "version": "0.1.44",
+    "version": "0.1.45",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -711,7 +711,6 @@
     "与基准是同一个文件，无需比较": "Es el mismo archivo que la base — nada que comparar",
     "以后再说": "Después",
     "以明文保存的服务器密码": "contraseñas de servidor guardadas en texto plano",
-    "会话未恢复：SFTP 需要验证（{msg}）": "Sesión no restaurada: SFTP requiere verificación ({msg})",
     "保存会话失败：{msg}": "Error al guardar la sesión: {msg}",
     "保存启动参数失败：{msg}": "Error al guardar argumentos de arranque: {msg}",
     "保存扩展名失败：{msg}": "Error al guardar extensiones: {msg}",
@@ -732,7 +731,6 @@
     "向下还原": "Restaurar",
     "在对侧创建目录失败：{msg}": "Error al crear carpeta en el otro lado: {msg}",
     "在浏览器中打开": "Abrir en el navegador",
-    "复制到此处（按住 {key} 切换移动）": "Copiar aquí (mantén {key} para mover)",
     "密码不正确，请重试": "Contraseña incorrecta, inténtalo de nuevo",
     "密码错误，请重试": "Contraseña errónea — inténtalo de nuevo",
     "导入": "Importar",
@@ -785,7 +783,6 @@
     "目标目录已有同名条目：{name}\n{size}": "La carpeta de destino ya tiene: {name}\n{size}",
     "确定删除「{name}」？": "¿Quitar “{name}”?",
     "移入回收站失败": "Error al mover a la papelera",
-    "移动到此处": "Mover aquí",
     "移除常用工具失败：{msg}": "Error al quitar herramienta rápida: {msg}",
     "缩小": "Alejar",
     "覆盖上传": "Sobrescribir subida",
@@ -1722,7 +1719,16 @@
     "不是 Git 仓库：{path}": "No es un repositorio Git: {path}",
     "点击查看 Git 历史": "Clic para ver el historial de Git",
     "已添加 {n} 项到「{name}」": "Se añadieron {n} elemento(s) a «{name}»",
-    "所选项目已在「{name}」中": "Los elementos seleccionados ya están en «{name}»"
+    "所选项目已在「{name}」中": "Los elementos seleccionados ya están en «{name}»",
+    "会话已恢复": "Sesión restaurada",
+    "复制到此处": "Copiar aquí",
+    "无法连接「{server}」，是否重新连接？": "No se pudo conectar a \"{server}\". ¿Reconectar?",
+    "正在连接…": "Conectando…",
+    "正在连接「{server}」…": "Conectando a \"{server}\"…",
+    "此标签仅在本地恢复，尚未建立任何网络连接。": "Esta pestaña solo se restauró localmente; aún no se ha establecido ninguna conexión de red.",
+    "移动到此处（按住 {key} 复制）": "Mover aquí (mantén {key} para copiar)",
+    "连接失败": "Error de conexión",
+    "重新连接": "Reconectar"
   },
   "errors": {
     "CANCELLED": "Cancelado",
