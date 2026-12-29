@@ -2,7 +2,7 @@
   "meta": {
     "id": "zh-Hant",
     "name": "中文繁體",
-    "version": "0.1.44",
+    "version": "0.1.45",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1720,7 +1720,9 @@
     "Git 路径缺少仓库目录": "Git 路徑缺少儲存庫目錄",
     "Git 路径必须是绝对路径，例如 git://F:/pantheon/Project/R-Dir": "Git 路徑必須是絕對路徑，例如 git://F:/pantheon/Project/R-Dir",
     "不是 Git 仓库：{path}": "不是 Git 儲存庫：{path}",
-    "点击查看 Git 历史": "點擊查看 Git 歷史"
+    "点击查看 Git 历史": "點擊查看 Git 歷史",
+    "已添加 {n} 项到「{name}」": "已新增 {n} 項到「{name}」",
+    "所选项目已在「{name}」中": "所選項目已在「{name}」中"
   },
   "errors": {
     "CANCELLED": "已取消",

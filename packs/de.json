@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.43",
+    "version": "0.1.44",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1720,7 +1720,9 @@
     "Git 路径缺少仓库目录": "Im Git-Pfad fehlt das Repository-Verzeichnis",
     "Git 路径必须是绝对路径，例如 git://F:/pantheon/Project/R-Dir": "Git-Pfad muss absolut sein, z. B. git://F:/pantheon/Project/R-Dir",
     "不是 Git 仓库：{path}": "Kein Git-Repository: {path}",
-    "点击查看 Git 历史": "Klicken für den Git-Verlauf"
+    "点击查看 Git 历史": "Klicken für den Git-Verlauf",
+    "已添加 {n} 项到「{name}」": "{n} Element(e) zu „{name}“ hinzugefügt",
+    "所选项目已在「{name}」中": "Ausgewählte Elemente sind bereits in „{name}“"
   },
   "errors": {
     "CANCELLED": "Cancelled",
