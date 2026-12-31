@@ -2,7 +2,7 @@
   "meta": {
     "id": "pt",
     "name": "Português",
-    "version": "0.1.47",
+    "version": "0.1.48",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1307,7 +1307,6 @@
     "{n} 项 · {size}": "{n} itens · {size}",
     "{phase} {src} 到 {dest}": "{phase} {src} para {dest}",
     "{size}/秒": "{size}/s",
-    "← → 切换 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（滚轮/拖拽横移缩略图条）": "← → alternar · Home/End início/fim · G painel de álbum · Enter abrir · Esc sair (roda/arraste move a tira)",
     "临时目录": "Pasta temporária",
     "任务": "Tarefas",
     "全部解压": "Extrair tudo",
@@ -1735,7 +1734,9 @@
     "打开更新日志失败：{msg}": "Falha ao abrir o changelog: {msg}",
     "更新日志": "Changelog",
     "最近 {n} 个版本已随应用内置，更早版本从 GitHub 加载。": "As últimas {n} versões estão incluídas no app; versões mais antigas são carregadas do GitHub.",
-    "此版本仅包含内部改进": "Esta versão contém apenas melhorias internas."
+    "此版本仅包含内部改进": "Esta versão contém apenas melhorias internas.",
+    "← → 切换 · 滚轮翻页 · Ctrl+滚轮缩放 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（缩略图条滚轮/拖拽横移）": "← → alternar · roda vira página · Ctrl+roda amplia · Home/End início/fim · G painel de álbum · Enter abrir · Esc sair (roda/arraste move a tira)",
+    "Ctrl+滚轮缩放 · 拖拽平移 · 双击适配": "Ctrl+roda para zoom · arraste para mover · duplo clique para ajustar"
   },
   "errors": {
     "CANCELLED": "Cancelado",

@@ -2,7 +2,7 @@
   "meta": {
     "id": "en",
     "name": "English",
-    "version": "0.1.52",
+    "version": "0.1.53",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1307,7 +1307,6 @@
     "{n} 项 · {size}": "{n} items · {size}",
     "{phase} {src} 到 {dest}": "{phase} {src} to {dest}",
     "{size}/秒": "{size}/s",
-    "← → 切换 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（滚轮/拖拽横移缩略图条）": "← → switch · Home/End first/last · G album strip · Enter open · Esc exit (wheel/drag pans the strip)",
     "临时目录": "Temp folder",
     "任务": "Tasks",
     "全部解压": "Extract all",
@@ -1735,7 +1734,9 @@
     "打开更新日志失败：{msg}": "Failed to open changelog: {msg}",
     "更新日志": "Changelog",
     "最近 {n} 个版本已随应用内置，更早版本从 GitHub 加载。": "The latest {n} versions are bundled with the app; older versions are loaded from GitHub.",
-    "此版本仅包含内部改进": "This version contains internal improvements only."
+    "此版本仅包含内部改进": "This version contains internal improvements only.",
+    "← → 切换 · 滚轮翻页 · Ctrl+滚轮缩放 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（缩略图条滚轮/拖拽横移）": "← → switch · wheel turns pages · Ctrl+wheel zooms · Home/End first/last · G album strip · Enter open · Esc exit (wheel/drag pans the strip)",
+    "Ctrl+滚轮缩放 · 拖拽平移 · 双击适配": "Ctrl+wheel to zoom · drag to pan · double-click to fit"
   },
   "errors": {
     "CANCELLED": "Cancelled",

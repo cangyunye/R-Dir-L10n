@@ -2,7 +2,7 @@
   "meta": {
     "id": "de",
     "name": "Deutsch",
-    "version": "0.1.47",
+    "version": "0.1.48",
     "minAppVersion": "0.38.0"
   },
   "strings": {
@@ -1307,7 +1307,6 @@
     "{n} 项 · {size}": "{n} Elemente · {size}",
     "{phase} {src} 到 {dest}": "{phase} {src} nach {dest}",
     "{size}/秒": "{size}/s",
-    "← → 切换 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（滚轮/拖拽横移缩略图条）": "← → wechseln · Home/End Anfang/Ende · G Albumleiste · Enter öffnen · Esc beenden (Mausrad/Ziehen bewegt die Leiste)",
     "临时目录": "Temp-Ordner",
     "任务": "Aufgaben",
     "全部解压": "Alle entpacken",
@@ -1735,7 +1734,9 @@
     "打开更新日志失败：{msg}": "Änderungsprotokoll konnte nicht geöffnet werden: {msg}",
     "更新日志": "Änderungsprotokoll",
     "最近 {n} 个版本已随应用内置，更早版本从 GitHub 加载。": "Die letzten {n} Versionen sind in der App enthalten; ältere Versionen werden von GitHub geladen.",
-    "此版本仅包含内部改进": "Diese Version enthält nur interne Verbesserungen."
+    "此版本仅包含内部改进": "Diese Version enthält nur interne Verbesserungen.",
+    "← → 切换 · 滚轮翻页 · Ctrl+滚轮缩放 · Home/End 首尾 · G 相册面板 · Enter 外部打开 · Esc 退出（缩略图条滚轮/拖拽横移）": "← → wechseln · Mausrad blättert · Ctrl+Mausrad zoomt · Home/End Anfang/Ende · G Albumleiste · Enter öffnen · Esc beenden (Mausrad/Ziehen bewegt die Leiste)",
+    "Ctrl+滚轮缩放 · 拖拽平移 · 双击适配": "Ctrl+Mausrad zoomt · Ziehen verschiebt · Doppelklick passt an"
   },
   "errors": {
     "CANCELLED": "Cancelled",
